@@ -109,34 +109,15 @@
   box-shadow: 0 0 15px rgba(201, 162, 39, 0.5);
 }
 
-/* Adjacent (can move to) */
-.map-hotspot.adjacent {
+/* Available (can move to) */
+.map-hotspot.available {
   background: rgba(64, 201, 96, 0.3);
   border-color: var(--color-success);
-  animation: pulse-adjacent 2s ease-in-out infinite;
 }
 
-.map-hotspot.adjacent:active {
+.map-hotspot.available:active {
   background: rgba(64, 201, 96, 0.5);
   transform: translate(-50%, -50%) scale(1.02);
-}
-
-@keyframes pulse-adjacent {
-  0%, 100% {
-    box-shadow: 0 0 5px rgba(64, 201, 96, 0.3);
-  }
-  50% {
-    box-shadow: 0 0 15px rgba(64, 201, 96, 0.6);
-  }
-}
-
-/* Disabled (not adjacent) */
-.map-hotspot.disabled {
-  background: transparent;
-  border-color: transparent;
-  cursor: not-allowed;
-  opacity: 0;
-  pointer-events: none;
 }
 
 /* Legend */
@@ -165,10 +146,6 @@
 
 .legend-item.current .legend-dot {
   background: var(--color-primary);
-}
-
-.legend-item.adjacent .legend-dot {
-  background: var(--color-success);
 }
 
 /* Edit Mode Styles */

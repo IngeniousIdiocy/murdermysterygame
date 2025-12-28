@@ -9,8 +9,6 @@ const ASSET_VERSION = Date.now();
 const EDITABLE_MAP = import.meta.env.VITE_EDITABLE_MAP === 'true';
 
 function MapView({ mysteryId, locations, currentLocationId, onNavigate, onClose, onUpdateLocations }) {
-  const currentLocation = locations.find((loc) => loc.id === currentLocationId);
-  const adjacentIds = currentLocation?.connections || [];
   const containerRef = useRef(null);
   const [dragging, setDragging] = useState(null);
   const [selected, setSelected] = useState(null);
@@ -37,7 +35,7 @@ function MapView({ mysteryId, locations, currentLocationId, onNavigate, onClose,
   const mapImageUrl = `/assets/${mysteryId}/assets/map.png?v=${ASSET_VERSION}`;
 
   const handleLocationClick = (location) => {
-    if (!EDITABLE_MAP && adjacentIds.includes(location.id)) {
+    if (!EDITABLE_MAP && location.id !== currentLocationId) {
       onNavigate(location.id);
       onClose();
     }
@@ -232,7 +230,6 @@ function MapView({ mysteryId, locations, currentLocationId, onNavigate, onClose,
           {/* Location hotspots */}
           {locations.map((location) => {
             const isCurrentLocation = location.id === currentLocationId;
-            const isAdjacent = adjacentIds.includes(location.id);
             const hs = hotspots[location.id] || { x: 50, y: 50, width: 80, height: 50 };
             const isDragging = dragging === location.id;
             const isSelected = selected === location.id;
@@ -241,10 +238,8 @@ function MapView({ mysteryId, locations, currentLocationId, onNavigate, onClose,
               <button
                 key={location.id}
                 className={`map-hotspot ${isCurrentLocation ? 'current' : ''} ${
-                  isAdjacent ? 'adjacent' : ''
-                } ${!isCurrentLocation && !isAdjacent && !EDITABLE_MAP ? 'disabled' : ''} ${
-                  EDITABLE_MAP ? 'editable' : ''
-                } ${isDragging ? 'dragging' : ''} ${isSelected ? 'selected' : ''}`}
+                  !isCurrentLocation ? 'available' : ''
+                } ${EDITABLE_MAP ? 'editable' : ''} ${isDragging ? 'dragging' : ''} ${isSelected ? 'selected' : ''}`}
                 style={{
                   left: `${hs.x}%`,
                   top: `${hs.y}%`,
@@ -255,7 +250,7 @@ function MapView({ mysteryId, locations, currentLocationId, onNavigate, onClose,
                 }}
                 onClick={() => handleLocationClick(location)}
                 onPointerDown={(e) => handlePointerDown(e, location.id)}
-                disabled={!EDITABLE_MAP && !isAdjacent}
+                disabled={!EDITABLE_MAP && isCurrentLocation}
               >
                 {EDITABLE_MAP && (
                   <>
@@ -273,10 +268,7 @@ function MapView({ mysteryId, locations, currentLocationId, onNavigate, onClose,
         {!EDITABLE_MAP && (
           <div className="map-legend">
             <span className="legend-item current">
-              <span className="legend-dot"></span> Current Location
-            </span>
-            <span className="legend-item adjacent">
-              <span className="legend-dot"></span> Can Move Here
+              <span className="legend-dot"></span> You Are Here
             </span>
           </div>
         )}
