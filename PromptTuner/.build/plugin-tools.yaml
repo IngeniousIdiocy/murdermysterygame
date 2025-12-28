@@ -1,0 +1,81 @@
+client:
+  name: basic
+  file-system: device-agnostic
+tools: {}
+targets:
+  "PackageStructure": ["<PackageStructure>"]
+  "PromptTuner-arm64-apple-macosx26.0-debug.exe": ["<PromptTuner-arm64-apple-macosx26.0-debug.exe>"]
+  "PromptTuner-arm64-apple-macosx26.0-debug.module": ["<PromptTuner-arm64-apple-macosx26.0-debug.module>"]
+  "main": ["<PromptTuner-arm64-apple-macosx26.0-debug.exe>","<PromptTuner-arm64-apple-macosx26.0-debug.module>"]
+  "test": ["<PromptTuner-arm64-apple-macosx26.0-debug.exe>","<PromptTuner-arm64-apple-macosx26.0-debug.module>"]
+default: "main"
+nodes:
+  "/Users/mark/src/clones/murdermysterygame/PromptTuner/Sources/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+  "/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner":
+    is-mutated: true
+commands:
+  "/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner-entitlement.plist":
+    tool: write-auxiliary-file
+    inputs: ["<entitlement-plist>","<com.apple.security.get-task-allow>"]
+    outputs: ["/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner-entitlement.plist"]
+    description: "Write auxiliary file /Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner-entitlement.plist"
+
+  "/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/mark/src/clones/murdermysterygame/PromptTuner/Sources/main.swift"]
+    outputs: ["/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner.build/sources"]
+    description: "Write auxiliary file /Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner.build/sources"
+
+  "/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner.product/Objects.LinkFileList":
+    tool: write-auxiliary-file
+    inputs: ["<link-file-list>","/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner.build/main.swift.o"]
+    outputs: ["/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner.product/Objects.LinkFileList"]
+    description: "Write auxiliary file /Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner.product/Objects.LinkFileList"
+
+  "/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt":
+    tool: write-auxiliary-file
+    inputs: ["<swift-get-version>","/Library/Developer/CommandLineTools/usr/bin/swiftc"]
+    outputs: ["/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"]
+    always-out-of-date: "true"
+    description: "Write auxiliary file /Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+
+  "<PromptTuner-arm64-apple-macosx26.0-debug.exe>":
+    tool: phony
+    inputs: ["<PromptTuner-arm64-apple-macosx26.0-debug.exe-CodeSigning>"]
+    outputs: ["<PromptTuner-arm64-apple-macosx26.0-debug.exe>"]
+
+  "<PromptTuner-arm64-apple-macosx26.0-debug.module>":
+    tool: phony
+    inputs: ["/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner.build/main.swift.o","/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/Modules/PromptTuner.swiftmodule"]
+    outputs: ["<PromptTuner-arm64-apple-macosx26.0-debug.module>"]
+
+  "C.PromptTuner-arm64-apple-macosx26.0-debug.exe":
+    tool: shell
+    inputs: ["/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner.build/main.swift.o","/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner.product/Objects.LinkFileList"]
+    outputs: ["/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner"]
+    description: "Linking ./.build/arm64-apple-macosx/debug/PromptTuner"
+    args: ["/Library/Developer/CommandLineTools/usr/bin/swiftc","-L","/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug","-o","/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner","-module-name","PromptTuner","-Xlinker","-no_warn_duplicate_libraries","-emit-executable","-Xlinker","-alias","-Xlinker","_PromptTuner_main","-Xlinker","_main","-Xlinker","-rpath","-Xlinker","@loader_path","@/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner.product/Objects.LinkFileList","-Xlinker","-rpath","-Xlinker","/Library/Developer/CommandLineTools/usr/lib/swift-6.2/macosx","-target","arm64-apple-macosx14.0","-Xlinker","-add_ast_path","-Xlinker","/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/Modules/PromptTuner.swiftmodule","-I","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-L","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-plugin-path","/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing","-sdk","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-g"]
+
+  "C.PromptTuner-arm64-apple-macosx26.0-debug.exe-entitlements":
+    tool: shell
+    inputs: ["/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner","/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner-entitlement.plist"]
+    outputs: ["<PromptTuner-arm64-apple-macosx26.0-debug.exe-CodeSigning>"]
+    description: "Applying debug entitlements to ./.build/arm64-apple-macosx/debug/PromptTuner"
+    args: ["codesign","--force","--sign","-","--entitlements","/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner-entitlement.plist","/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner"]
+
+  "C.PromptTuner-arm64-apple-macosx26.0-debug.module":
+    tool: shell
+    inputs: ["/Users/mark/src/clones/murdermysterygame/PromptTuner/Sources/main.swift","/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt","/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner.build/sources"]
+    outputs: ["/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner.build/main.swift.o","/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/Modules/PromptTuner.swiftmodule"]
+    description: "Compiling Swift Module 'PromptTuner' (1 sources)"
+    args: ["/Library/Developer/CommandLineTools/usr/bin/swiftc","-module-name","PromptTuner","-emit-dependencies","-emit-module","-emit-module-path","/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/Modules/PromptTuner.swiftmodule","-output-file-map","/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner.build/output-file-map.json","-incremental","-c","@/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/PromptTuner.build/sources","-I","/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx14.0","-incremental","-enable-batch-mode","-serialize-diagnostics","-index-store-path","/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-j32","-DSWIFT_PACKAGE","-DDEBUG","-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE","-module-cache-path","/Users/mark/src/clones/murdermysterygame/PromptTuner/.build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-Xfrontend","-entry-point-function-name","-Xfrontend","PromptTuner_main","-parse-as-library","-swift-version","5","-I","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-L","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-plugin-path","/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing","-sdk","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-g","-Xcc","-isysroot","-Xcc","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-Xcc","-fPIC","-Xcc","-g","-package-name","prompttuner"]
+
+  "PackageStructure":
+    tool: package-structure-tool
+    inputs: ["/Users/mark/src/clones/murdermysterygame/PromptTuner/Sources/","/Users/mark/src/clones/murdermysterygame/PromptTuner/Package.swift","/Users/mark/src/clones/murdermysterygame/PromptTuner/Package.resolved"]
+    outputs: ["<PackageStructure>"]
+    description: "Planning build"
+    allow-missing-inputs: true
+

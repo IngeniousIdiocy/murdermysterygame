@@ -1,0 +1,19 @@
+name: PromptTuner
+options:
+  bundleIdPrefix: com.murdermystery
+  deploymentTarget:
+    macOS: "26.0"
+  xcodeVersion: "16.0"
+
+targets:
+  PromptTuner:
+    type: tool
+    platform: macOS
+    sources:
+      - Sources
+    settings:
+      base:
+        SWIFT_VERSION: "6.0"
+        PRODUCT_NAME: PromptTuner
+        MACOSX_DEPLOYMENT_TARGET: "26.0"
+        OTHER_SWIFT_FLAGS: "-parse-as-library"

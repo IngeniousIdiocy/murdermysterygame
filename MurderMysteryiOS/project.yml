@@ -1,0 +1,30 @@
+name: MurderMystery
+options:
+  bundleIdPrefix: com.murdermystery
+  deploymentTarget:
+    iOS: "26.0"
+    macOS: "26.0"
+  xcodeVersion: "26.0"
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+
+targets:
+  MurderMystery:
+    type: application
+    platform: [iOS, macOS]
+    sources:
+      - path: MurderMystery
+        excludes:
+          - "Info.plist"
+      - path: MurderMystery/Resources/Mysteries
+        type: folder
+    settings:
+      base:
+        INFOPLIST_FILE: MurderMystery/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.murdermystery.app
+        GENERATE_INFOPLIST_FILE: false
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SUPPORTS_MACCATALYST: false

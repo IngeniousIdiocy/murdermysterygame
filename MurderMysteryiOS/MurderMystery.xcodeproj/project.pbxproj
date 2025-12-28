@@ -1,0 +1,1199 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00BB7124CE65D05CF7E0C4B8 /* ph_garden.png in Resources */ = {isa = PBXBuildFile; fileRef = CDC9404CCE4C973064A63706 /* ph_garden.png */; };
+		01C3AFC8B5DDA99D2CB61B87 /* dining-room.json in Resources */ = {isa = PBXBuildFile; fileRef = 9375640793BAEF9AA9A311B9 /* dining-room.json */; };
+		02CCA1B1A11A9325084D94B1 /* ph_love-letters.png in Resources */ = {isa = PBXBuildFile; fileRef = 1A1EF85506ED6F73FB7EC307 /* ph_love-letters.png */; };
+		03D32E93A9371436A1C2F849 /* james-hartley.json in Resources */ = {isa = PBXBuildFile; fileRef = 08203EEFAD1F3BB54BC59092 /* james-hartley.json */; };
+		03DDBF346230F74EB35ACE9D /* james-hartley.md in Resources */ = {isa = PBXBuildFile; fileRef = 1863717054477BE9132394A9 /* james-hartley.md */; };
+		04B31DCF09ABE3EA0E21190A /* MysteryImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DFEED0514F365E6AFE61B84 /* MysteryImage.swift */; };
+		04BEEF46EAC304EFB39F6ED7 /* garden.json in Resources */ = {isa = PBXBuildFile; fileRef = 037DEEAA9C97A00FC8E4E97C /* garden.json */; };
+		05ED157D443AC56FE0C3811B /* r_poison-bottle.png in Resources */ = {isa = PBXBuildFile; fileRef = F7C2C1A672056E3991B29D84 /* r_poison-bottle.png */; };
+		0904EA200DE0087DA0CFF570 /* MapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D22A91CCE01E7A21CEEA6DFE /* MapView.swift */; };
+		0B3A6D5FC5C48A2792CA73E4 /* study.json in Resources */ = {isa = PBXBuildFile; fileRef = 676931A5E90E37598D3EA692 /* study.json */; };
+		0C033AF8CD786BA80B51F503 /* r_seating-chart.png in Resources */ = {isa = PBXBuildFile; fileRef = 9E754C4D9AA37487F63235AB /* r_seating-chart.png */; };
+		0C5FBC186C2AAC285037B5A3 /* foyer.md in Resources */ = {isa = PBXBuildFile; fileRef = E226872C677D3A55F07666A3 /* foyer.md */; };
+		0C886B5B7A3D9E4CF20DD7C6 /* victoria-sterling.json in Resources */ = {isa = PBXBuildFile; fileRef = A21E77F78922C6AF43D77A06 /* victoria-sterling.json */; };
+		0CB3FB04EE3BF8123008ACA7 /* GameViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E1E55829549DDD059E7A6CD /* GameViewModel.swift */; };
+		10DD6A4C7FD8DCDBCE3FC99F /* r_kitchen.png in Resources */ = {isa = PBXBuildFile; fileRef = 0E29C20AFA5EF3BBC30D07FF /* r_kitchen.png */; };
+		1286A286BBB5BC9B0E7AE75D /* seating-chart.json in Resources */ = {isa = PBXBuildFile; fileRef = 48482022DDDB60561F0FFEA3 /* seating-chart.json */; };
+		145037ACAD36872D45690AC1 /* poison-bottle.json in Resources */ = {isa = PBXBuildFile; fileRef = 4095E638F182E3C3A3E53C29 /* poison-bottle.json */; };
+		14636A3BD75D55E7370920DA /* ph_james-hartley.png in Resources */ = {isa = PBXBuildFile; fileRef = 3DC995584D7B785AEAD1CA1A /* ph_james-hartley.png */; };
+		149E1F0DAB0874ADF7DF458E /* detective-foster.md in Resources */ = {isa = PBXBuildFile; fileRef = 95EDE1AEA831CA15B3A828C3 /* detective-foster.md */; };
+		18767D7EF70BDB4D81C1E675 /* r_detective-foster.png in Resources */ = {isa = PBXBuildFile; fileRef = 1E4A86B1AB76632A784BD85B /* r_detective-foster.png */; };
+		190ABA5A2332B2484B755169 /* r_seating-chart.png in Resources */ = {isa = PBXBuildFile; fileRef = 9E754C4D9AA37487F63235AB /* r_seating-chart.png */; };
+		196E67CA0B332B34AAF062A7 /* love-letters.json in Resources */ = {isa = PBXBuildFile; fileRef = EC796F9816075E5ADFF81CA1 /* love-letters.json */; };
+		1ABB7903B851FC11441A219E /* reading-glasses.md in Resources */ = {isa = PBXBuildFile; fileRef = D71B85246A81D15DB1C63F61 /* reading-glasses.md */; };
+		1BFDF9B48714C2147732FB9D /* reading-glasses.json in Resources */ = {isa = PBXBuildFile; fileRef = 7BA46499B77A45DEEF2ECF17 /* reading-glasses.json */; };
+		1DE96A204E8731AAF69A3407 /* EvidenceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 485816A9C4602B8BA6F8B08E /* EvidenceView.swift */; };
+		1E74FF23C943EB1E5A7DD5C6 /* ph_spilled-brandy.png in Resources */ = {isa = PBXBuildFile; fileRef = 6C3A121715D8C65BD1D9F85F /* ph_spilled-brandy.png */; };
+		20BAE0B985151AF0E8E5DC27 /* thumbnail.json in Resources */ = {isa = PBXBuildFile; fileRef = 685F6B8A9341EF756F38F243 /* thumbnail.json */; };
+		20FD16146D5F7B0E01A6D94D /* love-letters.json in Resources */ = {isa = PBXBuildFile; fileRef = EC796F9816075E5ADFF81CA1 /* love-letters.json */; };
+		210B8271ACB5667582BFF069 /* ph_dr-chen.png in Resources */ = {isa = PBXBuildFile; fileRef = A6C77BE777CC7E43A2E11CC9 /* ph_dr-chen.png */; };
+		2169595E88678BFCB89CF7AE /* r_thomas-reed.png in Resources */ = {isa = PBXBuildFile; fileRef = 6CE068D4D2DBD294FFFEFCAD /* r_thomas-reed.png */; };
+		229D18B54DFBE1762926B018 /* GameState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55066B347108860FD77CF4F7 /* GameState.swift */; };
+		26B8C10CD1E7FAAC2F16AE82 /* Mystery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C451C9E6777108245BCD64C /* Mystery.swift */; };
+		26F174DFFCF61D5B2DF6A493 /* r_muddy-footprints.png in Resources */ = {isa = PBXBuildFile; fileRef = 0282DD160DDDD6C819DB4965 /* r_muddy-footprints.png */; };
+		2733E28BB9BC615C226F249F /* seating-chart.md in Resources */ = {isa = PBXBuildFile; fileRef = 119DA13F56FE29A50D6159E6 /* seating-chart.md */; };
+		2B38DD3B28C32B1E4264975E /* StoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D000AC818CE5833AA16FB55 /* StoryView.swift */; };
+		2BE00DFBC8F9E4EC07644E02 /* study.md in Resources */ = {isa = PBXBuildFile; fileRef = 5A5241251A30EE931CA2D769 /* study.md */; };
+		2C0ADA43F4DDBF8AA926E464 /* r_lady-margaret.png in Resources */ = {isa = PBXBuildFile; fileRef = A207F2EAD65CF365776951E5 /* r_lady-margaret.png */; };
+		2F92CD743BAFCDA3E55988C4 /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 426173FAA409E1FDE03B0EB4 /* GameView.swift */; };
+		3163DC5F9F2FDCFFDE27470B /* GameMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1535CFD4D4DB310909F887DC /* GameMapView.swift */; };
+		32C8C90848FC098BE8734AD2 /* r_reading-glasses.png in Resources */ = {isa = PBXBuildFile; fileRef = 5043AA63DC4FBB2BC3711B6C /* r_reading-glasses.png */; };
+		370BC80FFE0B419695DB569C /* r_map.png in Resources */ = {isa = PBXBuildFile; fileRef = CD4A50F12C85A655FED321B2 /* r_map.png */; };
+		38B455F8685F4384DB6AAE32 /* ph_seating-chart.png in Resources */ = {isa = PBXBuildFile; fileRef = A4B2D3BF04263F33EAD96F2E /* ph_seating-chart.png */; };
+		399EBEB3A719973734BFEA54 /* dr-chen.json in Resources */ = {isa = PBXBuildFile; fileRef = CF7E950122CC6D17485FDC6A /* dr-chen.json */; };
+		39AB55D66E06EECEB85A5535 /* r_business-contract.png in Resources */ = {isa = PBXBuildFile; fileRef = 0431DD4FF1606DBC711CA748 /* r_business-contract.png */; };
+		3A3A684484CBA941641CE417 /* ph_prescription-note.png in Resources */ = {isa = PBXBuildFile; fileRef = 64DE0AF0DA8FE812F83829A7 /* ph_prescription-note.png */; };
+		3AAF3CCDC1523AFC8C3D60C5 /* AccusationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB36E0077CB02158EC21B29A /* AccusationView.swift */; };
+		3BA9F88A5B8CD73F6C02A2E6 /* r_financial-ledger.png in Resources */ = {isa = PBXBuildFile; fileRef = 74A5FB62BAC48384E390FC32 /* r_financial-ledger.png */; };
+		3BE50E9E7D31B7337661BF14 /* AccusationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB36E0077CB02158EC21B29A /* AccusationView.swift */; };
+		3C24D3F00B37C2A8D17C665B /* ph_kitchen.png in Resources */ = {isa = PBXBuildFile; fileRef = CE5B543E61A3FEFAE64CC61C /* ph_kitchen.png */; };
+		3C2CBEF7D03820DB5B0134AD /* ph_library.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FCFA8CD245326D36EC6C152 /* ph_library.png */; };
+		3CB28E122CAE6D1C6594BC39 /* Mysteries in Resources */ = {isa = PBXBuildFile; fileRef = 4692B291358D8948FD3A0E21 /* Mysteries */; };
+		3EBC40206A6608955F3748D7 /* muddy-footprints.md in Resources */ = {isa = PBXBuildFile; fileRef = 092D65D5F6E0DD148424BDDA /* muddy-footprints.md */; };
+		4016ED83C00325B1F817F888 /* brandy-glass.md in Resources */ = {isa = PBXBuildFile; fileRef = F9D2D055AD53BE52254EFC59 /* brandy-glass.md */; };
+		40F6FD35C1043B0CBC5A4AC3 /* library.json in Resources */ = {isa = PBXBuildFile; fileRef = EFF6BE0E9D2E0241B8A11B7E /* library.json */; };
+		42D64E2D864768B5CC864CA6 /* r_thumbnail.png in Resources */ = {isa = PBXBuildFile; fileRef = E920FE66AE1C993514C6DD80 /* r_thumbnail.png */; };
+		4513920F075A6C967E80A5BA /* detective-foster.json in Resources */ = {isa = PBXBuildFile; fileRef = 2039962270D24577ECBB8B30 /* detective-foster.json */; };
+		456FB1570294FBDCB7FB19A1 /* thomas-reed.json in Resources */ = {isa = PBXBuildFile; fileRef = 072F35D1DFAAF1A903A06180 /* thomas-reed.json */; };
+		4577049CFEE35AF45702E071 /* dr-chen.json in Resources */ = {isa = PBXBuildFile; fileRef = CF7E950122CC6D17485FDC6A /* dr-chen.json */; };
+		4590ABCB66A9DD6A99810C07 /* lady-margaret.md in Resources */ = {isa = PBXBuildFile; fileRef = FD19B33C43F3805709882336 /* lady-margaret.md */; };
+		480D1694607A35D103A2F9DB /* SceneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EC2BBA7604B15992E899D0C /* SceneView.swift */; };
+		48C1D2A86121C52291EE04FE /* ph_seating-chart.png in Resources */ = {isa = PBXBuildFile; fileRef = A4B2D3BF04263F33EAD96F2E /* ph_seating-chart.png */; };
+		4935EF5CEB360A35864E6208 /* r_brandy-glass.png in Resources */ = {isa = PBXBuildFile; fileRef = 3AEE9F83513CEA9322628C3E /* r_brandy-glass.png */; };
+		49A21659DDB6DB77AD01B7F8 /* MurderMysteryApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1787C79277C1055B528A6E2E /* MurderMysteryApp.swift */; };
+		4B7FDCBBDD9502636C7A1DF3 /* financial-ledger.md in Resources */ = {isa = PBXBuildFile; fileRef = 2F2D8BBB6FDD29459E15F097 /* financial-ledger.md */; };
+		4C27134144F7A6714C857586 /* map.json in Resources */ = {isa = PBXBuildFile; fileRef = 5C6C649DA70C85FB3E106443 /* map.json */; };
+		4C80509972BA8669A25A3E82 /* ph_foyer.png in Resources */ = {isa = PBXBuildFile; fileRef = 1DC92CBBC3E71FD731BEE23F /* ph_foyer.png */; };
+		4D8E7D7EE4B06D8AA3C622C9 /* ph_thomas-reed.png in Resources */ = {isa = PBXBuildFile; fileRef = A51AB26E818C254600D9A1EF /* ph_thomas-reed.png */; };
+		4D9D80BAB9C129ECD6EAF4F3 /* detective-foster.json in Resources */ = {isa = PBXBuildFile; fileRef = 2039962270D24577ECBB8B30 /* detective-foster.json */; };
+		4DCC67FE04D996B3CF8892E0 /* MysteryLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 103AF60DEF9B21244E214702 /* MysteryLoader.swift */; };
+		4EE18F95EE8384C1B1000893 /* r_thumbnail.png in Resources */ = {isa = PBXBuildFile; fileRef = E920FE66AE1C993514C6DD80 /* r_thumbnail.png */; };
+		4F95C1A182B13F88F972FDFD /* NotebookView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5BB027AFE8167058FEDBCE7 /* NotebookView.swift */; };
+		521BC8ADAC33D20E5D71E967 /* business-contract.json in Resources */ = {isa = PBXBuildFile; fileRef = CB68DDF55A5EB13507C2A08E /* business-contract.json */; };
+		549D1CC4D25FA32244B23DD5 /* r_lady-margaret.png in Resources */ = {isa = PBXBuildFile; fileRef = A207F2EAD65CF365776951E5 /* r_lady-margaret.png */; };
+		555BBB9CB7A2D0F8620D082D /* seating-chart.md in Resources */ = {isa = PBXBuildFile; fileRef = 119DA13F56FE29A50D6159E6 /* seating-chart.md */; };
+		556BD139176EED56E21588B4 /* map.json in Resources */ = {isa = PBXBuildFile; fileRef = 5C6C649DA70C85FB3E106443 /* map.json */; };
+		562534E9F759D0F2480B14D1 /* poison-bottle.json in Resources */ = {isa = PBXBuildFile; fileRef = 4095E638F182E3C3A3E53C29 /* poison-bottle.json */; };
+		58CA7A919E5BBF2958445E10 /* library.json in Resources */ = {isa = PBXBuildFile; fileRef = EFF6BE0E9D2E0241B8A11B7E /* library.json */; };
+		5A40C0A38BDAB105D435B567 /* r_study.png in Resources */ = {isa = PBXBuildFile; fileRef = 7F844382B73D7738DAB6A536 /* r_study.png */; };
+		5A9413D4F5F76E273A294438 /* r_james-hartley.png in Resources */ = {isa = PBXBuildFile; fileRef = 32C35BB890AB030F48B88E3C /* r_james-hartley.png */; };
+		5B213133410DC053E650AED2 /* ph_lady-margaret.png in Resources */ = {isa = PBXBuildFile; fileRef = 51F0A987454E4488AE06DF4E /* ph_lady-margaret.png */; };
+		5CD44F82D5BC2A9FC75CEAF1 /* library.md in Resources */ = {isa = PBXBuildFile; fileRef = A625205826A63F7A48ADAF3F /* library.md */; };
+		5D08A7DD76432D01730AB36C /* r_victoria-sterling.png in Resources */ = {isa = PBXBuildFile; fileRef = F3E995974392F825BF995BB6 /* r_victoria-sterling.png */; };
+		604BD41F2841BA578EA3A8D0 /* victoria-sterling.md in Resources */ = {isa = PBXBuildFile; fileRef = B019AD23222B30AE025B28FB /* victoria-sterling.md */; };
+		62503447A84A5145A4986978 /* garden.json in Resources */ = {isa = PBXBuildFile; fileRef = 037DEEAA9C97A00FC8E4E97C /* garden.json */; };
+		62C519CC7E258CB1FE74738F /* ph_muddy-footprints.png in Resources */ = {isa = PBXBuildFile; fileRef = 98323DBCD4BC646C3B3E587D /* ph_muddy-footprints.png */; };
+		6470A7A53AFDF204C76C4FF4 /* r_kitchen.png in Resources */ = {isa = PBXBuildFile; fileRef = 0E29C20AFA5EF3BBC30D07FF /* r_kitchen.png */; };
+		6568D041A60E4F68A016E618 /* ph_business-contract.png in Resources */ = {isa = PBXBuildFile; fileRef = 2E991C330D53F4263FEA0D22 /* ph_business-contract.png */; };
+		658930554BD1BFB27F4AA0C5 /* r_reading-glasses.png in Resources */ = {isa = PBXBuildFile; fileRef = 5043AA63DC4FBB2BC3711B6C /* r_reading-glasses.png */; };
+		6859EF3862C5ED8204051EDF /* ph_study.png in Resources */ = {isa = PBXBuildFile; fileRef = F0C7B8226797D0B4BC4D7156 /* ph_study.png */; };
+		688D94C72057EA819DC4F04D /* business-contract.json in Resources */ = {isa = PBXBuildFile; fileRef = CB68DDF55A5EB13507C2A08E /* business-contract.json */; };
+		6949B3A25455C2269408AB36 /* r_love-letters.png in Resources */ = {isa = PBXBuildFile; fileRef = 077244F73EDB7146508C48C2 /* r_love-letters.png */; };
+		69D21E07AD11A222530FC299 /* ph_financial-ledger.png in Resources */ = {isa = PBXBuildFile; fileRef = 2480B6AD0CE356D908A7C29F /* ph_financial-ledger.png */; };
+		6B0EA5401EA4491ABC740C2A /* ph_reading-glasses.png in Resources */ = {isa = PBXBuildFile; fileRef = 8B98CD7554223D3356B3EAEB /* ph_reading-glasses.png */; };
+		6B1BCEB86D58DC12579E29D3 /* spoilers.md in Resources */ = {isa = PBXBuildFile; fileRef = CD939C293DAB1207E9A80043 /* spoilers.md */; };
+		6FBE77537D0E0EB10879E657 /* ph_map.png in Resources */ = {isa = PBXBuildFile; fileRef = 0EEEEEE1D393360312554A99 /* ph_map.png */; };
+		709E0CCFE9DE13A8935B8E97 /* study.md in Resources */ = {isa = PBXBuildFile; fileRef = 5A5241251A30EE931CA2D769 /* study.md */; };
+		712B3F6CE4C08F11152F97E2 /* spilled-brandy.json in Resources */ = {isa = PBXBuildFile; fileRef = 90A6697F4F3A6622B2FD98B7 /* spilled-brandy.json */; };
+		71CB6055A27712B5B7E79E2F /* ph_thomas-reed.png in Resources */ = {isa = PBXBuildFile; fileRef = A51AB26E818C254600D9A1EF /* ph_thomas-reed.png */; };
+		7285B773A241C266B7BE832D /* MysterySelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E5531D226808BCD921C9A8C /* MysterySelectionView.swift */; };
+		72A74F1B7AFC5E27632308A5 /* ph_foyer.png in Resources */ = {isa = PBXBuildFile; fileRef = 1DC92CBBC3E71FD731BEE23F /* ph_foyer.png */; };
+		7395EADFE5091F92E350DE4D /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 06B0F94C7EC894C7C72FEDE2 /* manifest.json */; };
+		73D5CFCC746CEEB3231ACD61 /* ph_poison-bottle.png in Resources */ = {isa = PBXBuildFile; fileRef = 24FAC8DAAB7C6A7536B014A5 /* ph_poison-bottle.png */; };
+		7428229AE222486DE6A58638 /* james-hartley.json in Resources */ = {isa = PBXBuildFile; fileRef = 08203EEFAD1F3BB54BC59092 /* james-hartley.json */; };
+		745FD744F630898507120E28 /* r_brandy-glass.png in Resources */ = {isa = PBXBuildFile; fileRef = 3AEE9F83513CEA9322628C3E /* r_brandy-glass.png */; };
+		74892AFCCEFD4F63984AEB8C /* garden.md in Resources */ = {isa = PBXBuildFile; fileRef = 95D195554CD399C5A5E9B7AD /* garden.md */; };
+		74D326AB2D2AAA1EDDA60F69 /* r_dr-chen.png in Resources */ = {isa = PBXBuildFile; fileRef = FA21AA9FF0CC1BA661143677 /* r_dr-chen.png */; };
+		75240BEC80BB51BDE348EA84 /* r_garden.png in Resources */ = {isa = PBXBuildFile; fileRef = F89C6B879BFD0ACA8A702891 /* r_garden.png */; };
+		765A2DBEB9FFF6741BA7089D /* thomas-reed.json in Resources */ = {isa = PBXBuildFile; fileRef = 072F35D1DFAAF1A903A06180 /* thomas-reed.json */; };
+		76AE7B7AE2E5BDC46E3F70A2 /* r_foyer.png in Resources */ = {isa = PBXBuildFile; fileRef = D24688AF3350FDF72845BF4F /* r_foyer.png */; };
+		79B25E462B4BC077A8170DBF /* financial-ledger.json in Resources */ = {isa = PBXBuildFile; fileRef = A2EDAE958160AAA9EE6D1B10 /* financial-ledger.json */; };
+		79E0D1F818FF4DA79458A1D6 /* ph_study.png in Resources */ = {isa = PBXBuildFile; fileRef = F0C7B8226797D0B4BC4D7156 /* ph_study.png */; };
+		7A0B3DBC90F583578AB5BA50 /* r_map.png in Resources */ = {isa = PBXBuildFile; fileRef = CD4A50F12C85A655FED321B2 /* r_map.png */; };
+		7B06C120ECE4D36EA8B6AC19 /* study.json in Resources */ = {isa = PBXBuildFile; fileRef = 676931A5E90E37598D3EA692 /* study.json */; };
+		7C08B41D02E78367B373E36B /* ph_map.png in Resources */ = {isa = PBXBuildFile; fileRef = 0EEEEEE1D393360312554A99 /* ph_map.png */; };
+		7D9EFEFE28C6A25034010C18 /* MysteryLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 103AF60DEF9B21244E214702 /* MysteryLoader.swift */; };
+		7DAC6A20106BF0059B48EADF /* ph_muddy-footprints.png in Resources */ = {isa = PBXBuildFile; fileRef = 98323DBCD4BC646C3B3E587D /* ph_muddy-footprints.png */; };
+		7F09719E60B064BFEF11CEAA /* CrossPlatform.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15EB37A836BD30C4CFF4491E /* CrossPlatform.swift */; };
+		8010D1472A471FDD83950CDB /* dr-chen.md in Resources */ = {isa = PBXBuildFile; fileRef = 3BA4C95B9387F42728A69D4C /* dr-chen.md */; };
+		805D77610735921C091DB109 /* r_muddy-footprints.png in Resources */ = {isa = PBXBuildFile; fileRef = 0282DD160DDDD6C819DB4965 /* r_muddy-footprints.png */; };
+		81C024F7111F03D10C45C6C6 /* ph_lady-margaret.png in Resources */ = {isa = PBXBuildFile; fileRef = 51F0A987454E4488AE06DF4E /* ph_lady-margaret.png */; };
+		824921BA2002B3F83CAC0996 /* lady-margaret.md in Resources */ = {isa = PBXBuildFile; fileRef = FD19B33C43F3805709882336 /* lady-margaret.md */; };
+		82AA618A5E41B46E30739B8C /* ph_thumbnail.png in Resources */ = {isa = PBXBuildFile; fileRef = 2B309926A28984897BD2ED39 /* ph_thumbnail.png */; };
+		83E4E78096F73EF5F6ABEE8D /* thumbnail.json in Resources */ = {isa = PBXBuildFile; fileRef = 685F6B8A9341EF756F38F243 /* thumbnail.json */; };
+		846B620566591E6B9B832C26 /* NotebookView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5BB027AFE8167058FEDBCE7 /* NotebookView.swift */; };
+		85CC2C603821D1F5C7EFF53B /* ph_dr-chen.png in Resources */ = {isa = PBXBuildFile; fileRef = A6C77BE777CC7E43A2E11CC9 /* ph_dr-chen.png */; };
+		868FDF36CBACDB3B674E2A4A /* GameOverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D96121683FDB3E75A0D8D7C3 /* GameOverView.swift */; };
+		86919A1B28E9299CFF3C90F2 /* ph_dining-room.png in Resources */ = {isa = PBXBuildFile; fileRef = A9328640B50484B332C9EB1C /* ph_dining-room.png */; };
+		87D845EDDF96B18BB7D8ED79 /* GameViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E1E55829549DDD059E7A6CD /* GameViewModel.swift */; };
+		88514B68CAB78B64CA568F10 /* spilled-brandy.json in Resources */ = {isa = PBXBuildFile; fileRef = 90A6697F4F3A6622B2FD98B7 /* spilled-brandy.json */; };
+		89BC34E7E9397CC0EA03F779 /* ph_detective-foster.png in Resources */ = {isa = PBXBuildFile; fileRef = 34F13A8535B0A4B478A59CD5 /* ph_detective-foster.png */; };
+		89C49D3EDEA2E2C68FA92654 /* kitchen.md in Resources */ = {isa = PBXBuildFile; fileRef = F7641BAF6515AC4ED6B00FE1 /* kitchen.md */; };
+		8A603A286498C4CDEB9FC605 /* ph_business-contract.png in Resources */ = {isa = PBXBuildFile; fileRef = 2E991C330D53F4263FEA0D22 /* ph_business-contract.png */; };
+		8AA8507CA69A946ABF56D67B /* lady-margaret.json in Resources */ = {isa = PBXBuildFile; fileRef = A0C4947D6CADD606B9B37BB9 /* lady-margaret.json */; };
+		8ACB33300553B3B93E688892 /* poison-bottle.md in Resources */ = {isa = PBXBuildFile; fileRef = 9D18C82999CFB675CCD91B02 /* poison-bottle.md */; };
+		8AD7FE4BA0E42524FBE4DE44 /* spoilers.md in Resources */ = {isa = PBXBuildFile; fileRef = CD939C293DAB1207E9A80043 /* spoilers.md */; };
+		8D9E00DE9440F819CA80D57E /* kitchen.md in Resources */ = {isa = PBXBuildFile; fileRef = F7641BAF6515AC4ED6B00FE1 /* kitchen.md */; };
+		8DDC8A301B24E2945E7056E1 /* library.md in Resources */ = {isa = PBXBuildFile; fileRef = A625205826A63F7A48ADAF3F /* library.md */; };
+		8E710591E1CEBA169C90E55B /* MainGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3003CE62C70A76B0C12DDFA3 /* MainGameView.swift */; };
+		8E8C21D932FEA8B79BB8C14D /* r_prescription-note.png in Resources */ = {isa = PBXBuildFile; fileRef = F67346A3B9196FC8C8623436 /* r_prescription-note.png */; };
+		92C007B0F38B7ED4FB064D6B /* financial-ledger.md in Resources */ = {isa = PBXBuildFile; fileRef = 2F2D8BBB6FDD29459E15F097 /* financial-ledger.md */; };
+		93D4706B0C05A49A63BDB074 /* prescription-note.md in Resources */ = {isa = PBXBuildFile; fileRef = CACA32E3600BAD2A32AC2EB0 /* prescription-note.md */; };
+		93DF22A5E6A1D1DBC79D035D /* r_library.png in Resources */ = {isa = PBXBuildFile; fileRef = 8B85EA56499EA11ECBC35641 /* r_library.png */; };
+		94B20A78813A7FAF9C8415E8 /* MurderMysteryApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1787C79277C1055B528A6E2E /* MurderMysteryApp.swift */; };
+		952373AA240C0FF163DF8748 /* r_dining-room.png in Resources */ = {isa = PBXBuildFile; fileRef = 6ECF5482CEC61DBEC6D15253 /* r_dining-room.png */; };
+		95C447D7C368FE25CE1E7901 /* seating-chart.json in Resources */ = {isa = PBXBuildFile; fileRef = 48482022DDDB60561F0FFEA3 /* seating-chart.json */; };
+		97783516DC7ACA9105AF98B0 /* kitchen.json in Resources */ = {isa = PBXBuildFile; fileRef = 4D6A219482A857CAF45C7A8F /* kitchen.json */; };
+		978AFF16FDAF9A0EE0B7BECF /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 06B0F94C7EC894C7C72FEDE2 /* manifest.json */; };
+		98CC4088127CDD39FABB5BAA /* foyer.json in Resources */ = {isa = PBXBuildFile; fileRef = C6F6C7FCB2FDEAB2BADAF2F6 /* foyer.json */; };
+		9A0DFEC6A036DBA4EBFF0BD7 /* victoria-sterling.json in Resources */ = {isa = PBXBuildFile; fileRef = A21E77F78922C6AF43D77A06 /* victoria-sterling.json */; };
+		9A42F37255536BA0DFBB5D68 /* love-letters.md in Resources */ = {isa = PBXBuildFile; fileRef = 5E59EC22A7FD8A5EB8B20E52 /* love-letters.md */; };
+		9B2A27BE836E7E81A338D100 /* r_financial-ledger.png in Resources */ = {isa = PBXBuildFile; fileRef = 74A5FB62BAC48384E390FC32 /* r_financial-ledger.png */; };
+		9C2672DFBAE205BC284BD4C5 /* dining-room.json in Resources */ = {isa = PBXBuildFile; fileRef = 9375640793BAEF9AA9A311B9 /* dining-room.json */; };
+		9D68974FED81A251FD67C391 /* brandy-glass.json in Resources */ = {isa = PBXBuildFile; fileRef = 1DE4F588D720BB49608EFF31 /* brandy-glass.json */; };
+		9D9A9F1997760DBBB0307434 /* ph_prescription-note.png in Resources */ = {isa = PBXBuildFile; fileRef = 64DE0AF0DA8FE812F83829A7 /* ph_prescription-note.png */; };
+		9F3C2534A99F9E5D99D713F3 /* spilled-brandy.md in Resources */ = {isa = PBXBuildFile; fileRef = 1047276D9F8EC2F78F659E5F /* spilled-brandy.md */; };
+		9FE97E6B5D2D54DD515982CA /* Mysteries in Resources */ = {isa = PBXBuildFile; fileRef = 4692B291358D8948FD3A0E21 /* Mysteries */; };
+		A00486F0896FCF0A9C91AE53 /* EvidenceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 485816A9C4602B8BA6F8B08E /* EvidenceView.swift */; };
+		A050BB51E4C421E73B73671F /* business-contract.md in Resources */ = {isa = PBXBuildFile; fileRef = C8FC826EE7EE110DF4EF16AC /* business-contract.md */; };
+		A0F700186FFD46F5C5028D12 /* prescription-note.json in Resources */ = {isa = PBXBuildFile; fileRef = 5FD548AB8CF9A77F98B0F9DD /* prescription-note.json */; };
+		A10FE1D3E25FA8CC05586692 /* ph_poison-bottle.png in Resources */ = {isa = PBXBuildFile; fileRef = 24FAC8DAAB7C6A7536B014A5 /* ph_poison-bottle.png */; };
+		A3A262830D3B292ACCEAD8C4 /* r_foyer.png in Resources */ = {isa = PBXBuildFile; fileRef = D24688AF3350FDF72845BF4F /* r_foyer.png */; };
+		A5CB89F33199394E0B774D74 /* ph_love-letters.png in Resources */ = {isa = PBXBuildFile; fileRef = 1A1EF85506ED6F73FB7EC307 /* ph_love-letters.png */; };
+		A5F62FDD245D6F9670FC2C5B /* prescription-note.md in Resources */ = {isa = PBXBuildFile; fileRef = CACA32E3600BAD2A32AC2EB0 /* prescription-note.md */; };
+		A97B94CB327A9734F218CCCF /* detective-foster.md in Resources */ = {isa = PBXBuildFile; fileRef = 95EDE1AEA831CA15B3A828C3 /* detective-foster.md */; };
+		ABC80FE68C27D21EE295896F /* MysterySelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E5531D226808BCD921C9A8C /* MysterySelectionView.swift */; };
+		AC63872915FF1C1D8D21641C /* r_spilled-brandy.png in Resources */ = {isa = PBXBuildFile; fileRef = 9C1EBC03482D64358E6269D8 /* r_spilled-brandy.png */; };
+		AE63DEF56DF7AD1E804874A8 /* MainGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3003CE62C70A76B0C12DDFA3 /* MainGameView.swift */; };
+		AFEFAE217EAC8CB01229A468 /* InterrogationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8493CC95D970A32915F11067 /* InterrogationView.swift */; };
+		B19C8B82BCADD5034F6D8B17 /* r_love-letters.png in Resources */ = {isa = PBXBuildFile; fileRef = 077244F73EDB7146508C48C2 /* r_love-letters.png */; };
+		B440FA073A9202754ED62E92 /* r_prescription-note.png in Resources */ = {isa = PBXBuildFile; fileRef = F67346A3B9196FC8C8623436 /* r_prescription-note.png */; };
+		B642C08D50BBF1B5FE6F3748 /* CrossPlatform.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15EB37A836BD30C4CFF4491E /* CrossPlatform.swift */; };
+		B6956D35AFC115B5B47558DC /* r_victoria-sterling.png in Resources */ = {isa = PBXBuildFile; fileRef = F3E995974392F825BF995BB6 /* r_victoria-sterling.png */; };
+		B785CA32BAA5E0927A91D289 /* r_spilled-brandy.png in Resources */ = {isa = PBXBuildFile; fileRef = 9C1EBC03482D64358E6269D8 /* r_spilled-brandy.png */; };
+		B7B26B4CCE0F014DE68A00EE /* ph_james-hartley.png in Resources */ = {isa = PBXBuildFile; fileRef = 3DC995584D7B785AEAD1CA1A /* ph_james-hartley.png */; };
+		B87C43B095EBA7F15DD19277 /* r_library.png in Resources */ = {isa = PBXBuildFile; fileRef = 8B85EA56499EA11ECBC35641 /* r_library.png */; };
+		BA18781FAFAE948F4F888B7B /* ph_financial-ledger.png in Resources */ = {isa = PBXBuildFile; fileRef = 2480B6AD0CE356D908A7C29F /* ph_financial-ledger.png */; };
+		BA18ED397FB3EDFB588623A1 /* intro.md in Resources */ = {isa = PBXBuildFile; fileRef = 708E50A67C587478980EF812 /* intro.md */; };
+		BA434116DB6876A7B3B2792E /* reading-glasses.md in Resources */ = {isa = PBXBuildFile; fileRef = D71B85246A81D15DB1C63F61 /* reading-glasses.md */; };
+		BBCAF26AE6A9FD89E1C93526 /* spilled-brandy.md in Resources */ = {isa = PBXBuildFile; fileRef = 1047276D9F8EC2F78F659E5F /* spilled-brandy.md */; };
+		BE890E451403460F48BD54CD /* GameMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1535CFD4D4DB310909F887DC /* GameMapView.swift */; };
+		C0468A27184AA2C0BB9A02F9 /* brandy-glass.md in Resources */ = {isa = PBXBuildFile; fileRef = F9D2D055AD53BE52254EFC59 /* brandy-glass.md */; };
+		C10E152D7AFAA47F292AFD0C /* victoria-sterling.md in Resources */ = {isa = PBXBuildFile; fileRef = B019AD23222B30AE025B28FB /* victoria-sterling.md */; };
+		C191BE211A61352E87AE2F1E /* muddy-footprints.json in Resources */ = {isa = PBXBuildFile; fileRef = 7913B00AF84B20BC11067DE6 /* muddy-footprints.json */; };
+		C2CBE802D23B44A1183836A0 /* Mystery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C451C9E6777108245BCD64C /* Mystery.swift */; };
+		C47F362B90AA71BD5C420684 /* r_study.png in Resources */ = {isa = PBXBuildFile; fileRef = 7F844382B73D7738DAB6A536 /* r_study.png */; };
+		C968FE87147942A7153B57D8 /* dining-room.md in Resources */ = {isa = PBXBuildFile; fileRef = 707E3D4940FD32F704B71821 /* dining-room.md */; };
+		CA1CF300EE64BDF383A2A618 /* LLMService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C391A76C60E80D97ED5E80FD /* LLMService.swift */; };
+		CAAEC7221B4CAE7002DD0D5E /* prescription-note.json in Resources */ = {isa = PBXBuildFile; fileRef = 5FD548AB8CF9A77F98B0F9DD /* prescription-note.json */; };
+		CDAA0D5E051C9CF7EAFCDD73 /* ph_victoria-sterling.png in Resources */ = {isa = PBXBuildFile; fileRef = E1FA1EE8B030D979E471A735 /* ph_victoria-sterling.png */; };
+		D19D5782B2275936D5851785 /* InterrogationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8493CC95D970A32915F11067 /* InterrogationView.swift */; };
+		D2C69E43144A74C751B7DF0E /* MysteryImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DFEED0514F365E6AFE61B84 /* MysteryImage.swift */; };
+		D368F74E83CD6F129D5E361A /* LLMService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C391A76C60E80D97ED5E80FD /* LLMService.swift */; };
+		D3DCEC94FD8481E30EB71D42 /* GameState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55066B347108860FD77CF4F7 /* GameState.swift */; };
+		D410727DE4AB4D7B5EC85521 /* garden.md in Resources */ = {isa = PBXBuildFile; fileRef = 95D195554CD399C5A5E9B7AD /* garden.md */; };
+		D518568A9ED7F06107EE71BC /* SceneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EC2BBA7604B15992E899D0C /* SceneView.swift */; };
+		D56A3BBEF98124E1620544BC /* StoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D000AC818CE5833AA16FB55 /* StoryView.swift */; };
+		D583EB617EFCE187C9D43D59 /* ph_dining-room.png in Resources */ = {isa = PBXBuildFile; fileRef = A9328640B50484B332C9EB1C /* ph_dining-room.png */; };
+		D68BAF918841EFCE92B1B72B /* brandy-glass.json in Resources */ = {isa = PBXBuildFile; fileRef = 1DE4F588D720BB49608EFF31 /* brandy-glass.json */; };
+		D954BA8EF851CA6A918CB3FF /* dr-chen.md in Resources */ = {isa = PBXBuildFile; fileRef = 3BA4C95B9387F42728A69D4C /* dr-chen.md */; };
+		DC46B2E49DDE952F6F8CC7B1 /* financial-ledger.json in Resources */ = {isa = PBXBuildFile; fileRef = A2EDAE958160AAA9EE6D1B10 /* financial-ledger.json */; };
+		DECDEBC205DD086DCA9B9C15 /* r_business-contract.png in Resources */ = {isa = PBXBuildFile; fileRef = 0431DD4FF1606DBC711CA748 /* r_business-contract.png */; };
+		DF221DF9D5D2A6F572C8EB47 /* ph_victoria-sterling.png in Resources */ = {isa = PBXBuildFile; fileRef = E1FA1EE8B030D979E471A735 /* ph_victoria-sterling.png */; };
+		DFFBCF4F143DF05B04996E57 /* foyer.json in Resources */ = {isa = PBXBuildFile; fileRef = C6F6C7FCB2FDEAB2BADAF2F6 /* foyer.json */; };
+		E0446C7AE04FF2284EF8D6C0 /* MapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D22A91CCE01E7A21CEEA6DFE /* MapView.swift */; };
+		E0943C553F341222BDEDBB65 /* r_dining-room.png in Resources */ = {isa = PBXBuildFile; fileRef = 6ECF5482CEC61DBEC6D15253 /* r_dining-room.png */; };
+		E23238599604B27A222B1CBA /* kitchen.json in Resources */ = {isa = PBXBuildFile; fileRef = 4D6A219482A857CAF45C7A8F /* kitchen.json */; };
+		E4AA1AF006D0A66E11A42AE4 /* GameOverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D96121683FDB3E75A0D8D7C3 /* GameOverView.swift */; };
+		E5A589C7A931BBDBA23C7172 /* ph_kitchen.png in Resources */ = {isa = PBXBuildFile; fileRef = CE5B543E61A3FEFAE64CC61C /* ph_kitchen.png */; };
+		E6801E77B0F5F6A905DBD8E6 /* dining-room.md in Resources */ = {isa = PBXBuildFile; fileRef = 707E3D4940FD32F704B71821 /* dining-room.md */; };
+		E6D42FBA719F978C52CE031A /* r_poison-bottle.png in Resources */ = {isa = PBXBuildFile; fileRef = F7C2C1A672056E3991B29D84 /* r_poison-bottle.png */; };
+		E6D70CA2D9AA7275C2FCA363 /* foyer.md in Resources */ = {isa = PBXBuildFile; fileRef = E226872C677D3A55F07666A3 /* foyer.md */; };
+		E6DE1472967A9196CEA9AFD2 /* r_james-hartley.png in Resources */ = {isa = PBXBuildFile; fileRef = 32C35BB890AB030F48B88E3C /* r_james-hartley.png */; };
+		EA7B4FC2E7278A88B4C440EC /* muddy-footprints.json in Resources */ = {isa = PBXBuildFile; fileRef = 7913B00AF84B20BC11067DE6 /* muddy-footprints.json */; };
+		EB81CF2E6308BCD0477C1E04 /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 426173FAA409E1FDE03B0EB4 /* GameView.swift */; };
+		EE2F1336E892E17FE68F7FBB /* r_dr-chen.png in Resources */ = {isa = PBXBuildFile; fileRef = FA21AA9FF0CC1BA661143677 /* r_dr-chen.png */; };
+		EF0170F30AD1095817C3B625 /* ph_detective-foster.png in Resources */ = {isa = PBXBuildFile; fileRef = 34F13A8535B0A4B478A59CD5 /* ph_detective-foster.png */; };
+		EF61224C0AD642590ACE663E /* r_garden.png in Resources */ = {isa = PBXBuildFile; fileRef = F89C6B879BFD0ACA8A702891 /* r_garden.png */; };
+		EF8E4120DC0947F4B5F4C93B /* ph_brandy-glass.png in Resources */ = {isa = PBXBuildFile; fileRef = 3BD396FB503F513CA6F6FABA /* ph_brandy-glass.png */; };
+		F139A427A70A75CB5AA4910C /* r_detective-foster.png in Resources */ = {isa = PBXBuildFile; fileRef = 1E4A86B1AB76632A784BD85B /* r_detective-foster.png */; };
+		F14F7964CC3FAB393B21F81B /* reading-glasses.json in Resources */ = {isa = PBXBuildFile; fileRef = 7BA46499B77A45DEEF2ECF17 /* reading-glasses.json */; };
+		F17449B82F1BE4B6E53A9CC7 /* love-letters.md in Resources */ = {isa = PBXBuildFile; fileRef = 5E59EC22A7FD8A5EB8B20E52 /* love-letters.md */; };
+		F34AA5537B53C6473853ADA0 /* james-hartley.md in Resources */ = {isa = PBXBuildFile; fileRef = 1863717054477BE9132394A9 /* james-hartley.md */; };
+		F4001E875A3BC2668A1D2EA6 /* ph_reading-glasses.png in Resources */ = {isa = PBXBuildFile; fileRef = 8B98CD7554223D3356B3EAEB /* ph_reading-glasses.png */; };
+		F66CBDA4AA65FE511462C890 /* business-contract.md in Resources */ = {isa = PBXBuildFile; fileRef = C8FC826EE7EE110DF4EF16AC /* business-contract.md */; };
+		F6862DDBD1BBAB9E15F2B720 /* intro.md in Resources */ = {isa = PBXBuildFile; fileRef = 708E50A67C587478980EF812 /* intro.md */; };
+		F7B98E902D43E49A3444D56B /* ph_brandy-glass.png in Resources */ = {isa = PBXBuildFile; fileRef = 3BD396FB503F513CA6F6FABA /* ph_brandy-glass.png */; };
+		F7BF83FA35D5741CD3534885 /* ph_thumbnail.png in Resources */ = {isa = PBXBuildFile; fileRef = 2B309926A28984897BD2ED39 /* ph_thumbnail.png */; };
+		F8E823D1FB446D9F586C4CDD /* thomas-reed.md in Resources */ = {isa = PBXBuildFile; fileRef = C7105199E2BBE2300596FC70 /* thomas-reed.md */; };
+		FB1A79F5F916278792FBC7C7 /* thomas-reed.md in Resources */ = {isa = PBXBuildFile; fileRef = C7105199E2BBE2300596FC70 /* thomas-reed.md */; };
+		FB9909053168065463B7D13B /* ph_garden.png in Resources */ = {isa = PBXBuildFile; fileRef = CDC9404CCE4C973064A63706 /* ph_garden.png */; };
+		FC9E34936650E475FA478689 /* ph_library.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FCFA8CD245326D36EC6C152 /* ph_library.png */; };
+		FD92616BFC43A967B31905F9 /* poison-bottle.md in Resources */ = {isa = PBXBuildFile; fileRef = 9D18C82999CFB675CCD91B02 /* poison-bottle.md */; };
+		FDC6FA192F98F58D93888A30 /* r_thomas-reed.png in Resources */ = {isa = PBXBuildFile; fileRef = 6CE068D4D2DBD294FFFEFCAD /* r_thomas-reed.png */; };
+		FDF52420F8879CD9EF57CAFD /* ph_spilled-brandy.png in Resources */ = {isa = PBXBuildFile; fileRef = 6C3A121715D8C65BD1D9F85F /* ph_spilled-brandy.png */; };
+		FE7C8F9CD9F1A77618D5385F /* muddy-footprints.md in Resources */ = {isa = PBXBuildFile; fileRef = 092D65D5F6E0DD148424BDDA /* muddy-footprints.md */; };
+		FF36133A6D66D9BDFDF392BA /* lady-margaret.json in Resources */ = {isa = PBXBuildFile; fileRef = A0C4947D6CADD606B9B37BB9 /* lady-margaret.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0282DD160DDDD6C819DB4965 /* r_muddy-footprints.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "r_muddy-footprints.png"; sourceTree = "<group>"; };
+		037DEEAA9C97A00FC8E4E97C /* garden.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = garden.json; sourceTree = "<group>"; };
+		0431DD4FF1606DBC711CA748 /* r_business-contract.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "r_business-contract.png"; sourceTree = "<group>"; };
+		06B0F94C7EC894C7C72FEDE2 /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = manifest.json; sourceTree = "<group>"; };
+		072F35D1DFAAF1A903A06180 /* thomas-reed.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "thomas-reed.json"; sourceTree = "<group>"; };
+		077244F73EDB7146508C48C2 /* r_love-letters.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "r_love-letters.png"; sourceTree = "<group>"; };
+		08203EEFAD1F3BB54BC59092 /* james-hartley.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "james-hartley.json"; sourceTree = "<group>"; };
+		08DF07C59E60B9FCC9252701 /* MurderMystery.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MurderMystery.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		092D65D5F6E0DD148424BDDA /* muddy-footprints.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "muddy-footprints.md"; sourceTree = "<group>"; };
+		0E29C20AFA5EF3BBC30D07FF /* r_kitchen.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = r_kitchen.png; sourceTree = "<group>"; };
+		0EEEEEE1D393360312554A99 /* ph_map.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ph_map.png; sourceTree = "<group>"; };
+		103AF60DEF9B21244E214702 /* MysteryLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MysteryLoader.swift; sourceTree = "<group>"; };
+		1047276D9F8EC2F78F659E5F /* spilled-brandy.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "spilled-brandy.md"; sourceTree = "<group>"; };
+		119DA13F56FE29A50D6159E6 /* seating-chart.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "seating-chart.md"; sourceTree = "<group>"; };
+		1535CFD4D4DB310909F887DC /* GameMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameMapView.swift; sourceTree = "<group>"; };
+		15EB37A836BD30C4CFF4491E /* CrossPlatform.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrossPlatform.swift; sourceTree = "<group>"; };
+		1787C79277C1055B528A6E2E /* MurderMysteryApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MurderMysteryApp.swift; sourceTree = "<group>"; };
+		1863717054477BE9132394A9 /* james-hartley.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "james-hartley.md"; sourceTree = "<group>"; };
+		1A1EF85506ED6F73FB7EC307 /* ph_love-letters.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ph_love-letters.png"; sourceTree = "<group>"; };
+		1C451C9E6777108245BCD64C /* Mystery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mystery.swift; sourceTree = "<group>"; };
+		1CB68AE317160347907CD29D /* MurderMystery.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MurderMystery.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1DC92CBBC3E71FD731BEE23F /* ph_foyer.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ph_foyer.png; sourceTree = "<group>"; };
+		1DE4F588D720BB49608EFF31 /* brandy-glass.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "brandy-glass.json"; sourceTree = "<group>"; };
+		1E4A86B1AB76632A784BD85B /* r_detective-foster.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "r_detective-foster.png"; sourceTree = "<group>"; };
+		1E5531D226808BCD921C9A8C /* MysterySelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MysterySelectionView.swift; sourceTree = "<group>"; };
+		2039962270D24577ECBB8B30 /* detective-foster.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "detective-foster.json"; sourceTree = "<group>"; };
+		2480B6AD0CE356D908A7C29F /* ph_financial-ledger.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ph_financial-ledger.png"; sourceTree = "<group>"; };
+		24FAC8DAAB7C6A7536B014A5 /* ph_poison-bottle.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ph_poison-bottle.png"; sourceTree = "<group>"; };
+		2B309926A28984897BD2ED39 /* ph_thumbnail.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ph_thumbnail.png; sourceTree = "<group>"; };
+		2E991C330D53F4263FEA0D22 /* ph_business-contract.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ph_business-contract.png"; sourceTree = "<group>"; };
+		2F2D8BBB6FDD29459E15F097 /* financial-ledger.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "financial-ledger.md"; sourceTree = "<group>"; };
+		3003CE62C70A76B0C12DDFA3 /* MainGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainGameView.swift; sourceTree = "<group>"; };
+		32C35BB890AB030F48B88E3C /* r_james-hartley.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "r_james-hartley.png"; sourceTree = "<group>"; };
+		34F13A8535B0A4B478A59CD5 /* ph_detective-foster.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ph_detective-foster.png"; sourceTree = "<group>"; };
+		3AEE9F83513CEA9322628C3E /* r_brandy-glass.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "r_brandy-glass.png"; sourceTree = "<group>"; };
+		3BA4C95B9387F42728A69D4C /* dr-chen.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "dr-chen.md"; sourceTree = "<group>"; };
+		3BD396FB503F513CA6F6FABA /* ph_brandy-glass.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ph_brandy-glass.png"; sourceTree = "<group>"; };
+		3DC995584D7B785AEAD1CA1A /* ph_james-hartley.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ph_james-hartley.png"; sourceTree = "<group>"; };
+		4095E638F182E3C3A3E53C29 /* poison-bottle.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "poison-bottle.json"; sourceTree = "<group>"; };
+		426173FAA409E1FDE03B0EB4 /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
+		4692B291358D8948FD3A0E21 /* Mysteries */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Mysteries; path = MurderMystery/Resources/Mysteries; sourceTree = SOURCE_ROOT; };
+		48482022DDDB60561F0FFEA3 /* seating-chart.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "seating-chart.json"; sourceTree = "<group>"; };
+		485816A9C4602B8BA6F8B08E /* EvidenceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EvidenceView.swift; sourceTree = "<group>"; };
+		4D6A219482A857CAF45C7A8F /* kitchen.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = kitchen.json; sourceTree = "<group>"; };
+		4DFEED0514F365E6AFE61B84 /* MysteryImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MysteryImage.swift; sourceTree = "<group>"; };
+		4FCFA8CD245326D36EC6C152 /* ph_library.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ph_library.png; sourceTree = "<group>"; };
+		5043AA63DC4FBB2BC3711B6C /* r_reading-glasses.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "r_reading-glasses.png"; sourceTree = "<group>"; };
+		51F0A987454E4488AE06DF4E /* ph_lady-margaret.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ph_lady-margaret.png"; sourceTree = "<group>"; };
+		55066B347108860FD77CF4F7 /* GameState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameState.swift; sourceTree = "<group>"; };
+		5A5241251A30EE931CA2D769 /* study.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = study.md; sourceTree = "<group>"; };
+		5C6C649DA70C85FB3E106443 /* map.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = map.json; sourceTree = "<group>"; };
+		5E59EC22A7FD8A5EB8B20E52 /* love-letters.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "love-letters.md"; sourceTree = "<group>"; };
+		5FD548AB8CF9A77F98B0F9DD /* prescription-note.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "prescription-note.json"; sourceTree = "<group>"; };
+		64DE0AF0DA8FE812F83829A7 /* ph_prescription-note.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ph_prescription-note.png"; sourceTree = "<group>"; };
+		676931A5E90E37598D3EA692 /* study.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = study.json; sourceTree = "<group>"; };
+		685F6B8A9341EF756F38F243 /* thumbnail.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = thumbnail.json; sourceTree = "<group>"; };
+		6C3A121715D8C65BD1D9F85F /* ph_spilled-brandy.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ph_spilled-brandy.png"; sourceTree = "<group>"; };
+		6CE068D4D2DBD294FFFEFCAD /* r_thomas-reed.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "r_thomas-reed.png"; sourceTree = "<group>"; };
+		6ECF5482CEC61DBEC6D15253 /* r_dining-room.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "r_dining-room.png"; sourceTree = "<group>"; };
+		707E3D4940FD32F704B71821 /* dining-room.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "dining-room.md"; sourceTree = "<group>"; };
+		708E50A67C587478980EF812 /* intro.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = intro.md; sourceTree = "<group>"; };
+		74A5FB62BAC48384E390FC32 /* r_financial-ledger.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "r_financial-ledger.png"; sourceTree = "<group>"; };
+		7913B00AF84B20BC11067DE6 /* muddy-footprints.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "muddy-footprints.json"; sourceTree = "<group>"; };
+		7BA46499B77A45DEEF2ECF17 /* reading-glasses.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "reading-glasses.json"; sourceTree = "<group>"; };
+		7D000AC818CE5833AA16FB55 /* StoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryView.swift; sourceTree = "<group>"; };
+		7F844382B73D7738DAB6A536 /* r_study.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = r_study.png; sourceTree = "<group>"; };
+		8493CC95D970A32915F11067 /* InterrogationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InterrogationView.swift; sourceTree = "<group>"; };
+		8B85EA56499EA11ECBC35641 /* r_library.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = r_library.png; sourceTree = "<group>"; };
+		8B98CD7554223D3356B3EAEB /* ph_reading-glasses.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ph_reading-glasses.png"; sourceTree = "<group>"; };
+		8E1E55829549DDD059E7A6CD /* GameViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewModel.swift; sourceTree = "<group>"; };
+		90A6697F4F3A6622B2FD98B7 /* spilled-brandy.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "spilled-brandy.json"; sourceTree = "<group>"; };
+		9375640793BAEF9AA9A311B9 /* dining-room.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "dining-room.json"; sourceTree = "<group>"; };
+		95D195554CD399C5A5E9B7AD /* garden.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = garden.md; sourceTree = "<group>"; };
+		95EDE1AEA831CA15B3A828C3 /* detective-foster.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "detective-foster.md"; sourceTree = "<group>"; };
+		98323DBCD4BC646C3B3E587D /* ph_muddy-footprints.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ph_muddy-footprints.png"; sourceTree = "<group>"; };
+		9C1EBC03482D64358E6269D8 /* r_spilled-brandy.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "r_spilled-brandy.png"; sourceTree = "<group>"; };
+		9D18C82999CFB675CCD91B02 /* poison-bottle.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "poison-bottle.md"; sourceTree = "<group>"; };
+		9E754C4D9AA37487F63235AB /* r_seating-chart.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "r_seating-chart.png"; sourceTree = "<group>"; };
+		9EC2BBA7604B15992E899D0C /* SceneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneView.swift; sourceTree = "<group>"; };
+		A0C4947D6CADD606B9B37BB9 /* lady-margaret.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "lady-margaret.json"; sourceTree = "<group>"; };
+		A207F2EAD65CF365776951E5 /* r_lady-margaret.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "r_lady-margaret.png"; sourceTree = "<group>"; };
+		A21E77F78922C6AF43D77A06 /* victoria-sterling.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "victoria-sterling.json"; sourceTree = "<group>"; };
+		A2EDAE958160AAA9EE6D1B10 /* financial-ledger.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "financial-ledger.json"; sourceTree = "<group>"; };
+		A4B2D3BF04263F33EAD96F2E /* ph_seating-chart.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ph_seating-chart.png"; sourceTree = "<group>"; };
+		A51AB26E818C254600D9A1EF /* ph_thomas-reed.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ph_thomas-reed.png"; sourceTree = "<group>"; };
+		A625205826A63F7A48ADAF3F /* library.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = library.md; sourceTree = "<group>"; };
+		A6C77BE777CC7E43A2E11CC9 /* ph_dr-chen.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ph_dr-chen.png"; sourceTree = "<group>"; };
+		A9328640B50484B332C9EB1C /* ph_dining-room.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ph_dining-room.png"; sourceTree = "<group>"; };
+		B019AD23222B30AE025B28FB /* victoria-sterling.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "victoria-sterling.md"; sourceTree = "<group>"; };
+		BB36E0077CB02158EC21B29A /* AccusationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccusationView.swift; sourceTree = "<group>"; };
+		C391A76C60E80D97ED5E80FD /* LLMService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LLMService.swift; sourceTree = "<group>"; };
+		C6F6C7FCB2FDEAB2BADAF2F6 /* foyer.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = foyer.json; sourceTree = "<group>"; };
+		C7105199E2BBE2300596FC70 /* thomas-reed.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "thomas-reed.md"; sourceTree = "<group>"; };
+		C8FC826EE7EE110DF4EF16AC /* business-contract.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "business-contract.md"; sourceTree = "<group>"; };
+		CACA32E3600BAD2A32AC2EB0 /* prescription-note.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "prescription-note.md"; sourceTree = "<group>"; };
+		CB68DDF55A5EB13507C2A08E /* business-contract.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "business-contract.json"; sourceTree = "<group>"; };
+		CD4A50F12C85A655FED321B2 /* r_map.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = r_map.png; sourceTree = "<group>"; };
+		CD939C293DAB1207E9A80043 /* spoilers.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = spoilers.md; sourceTree = "<group>"; };
+		CDC9404CCE4C973064A63706 /* ph_garden.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ph_garden.png; sourceTree = "<group>"; };
+		CE5B543E61A3FEFAE64CC61C /* ph_kitchen.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ph_kitchen.png; sourceTree = "<group>"; };
+		CF7E950122CC6D17485FDC6A /* dr-chen.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "dr-chen.json"; sourceTree = "<group>"; };
+		D22A91CCE01E7A21CEEA6DFE /* MapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapView.swift; sourceTree = "<group>"; };
+		D24688AF3350FDF72845BF4F /* r_foyer.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = r_foyer.png; sourceTree = "<group>"; };
+		D5BB027AFE8167058FEDBCE7 /* NotebookView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotebookView.swift; sourceTree = "<group>"; };
+		D71B85246A81D15DB1C63F61 /* reading-glasses.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "reading-glasses.md"; sourceTree = "<group>"; };
+		D96121683FDB3E75A0D8D7C3 /* GameOverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameOverView.swift; sourceTree = "<group>"; };
+		E1FA1EE8B030D979E471A735 /* ph_victoria-sterling.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ph_victoria-sterling.png"; sourceTree = "<group>"; };
+		E226872C677D3A55F07666A3 /* foyer.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = foyer.md; sourceTree = "<group>"; };
+		E920FE66AE1C993514C6DD80 /* r_thumbnail.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = r_thumbnail.png; sourceTree = "<group>"; };
+		EC796F9816075E5ADFF81CA1 /* love-letters.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "love-letters.json"; sourceTree = "<group>"; };
+		EFF6BE0E9D2E0241B8A11B7E /* library.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = library.json; sourceTree = "<group>"; };
+		F0C7B8226797D0B4BC4D7156 /* ph_study.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ph_study.png; sourceTree = "<group>"; };
+		F3E995974392F825BF995BB6 /* r_victoria-sterling.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "r_victoria-sterling.png"; sourceTree = "<group>"; };
+		F67346A3B9196FC8C8623436 /* r_prescription-note.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "r_prescription-note.png"; sourceTree = "<group>"; };
+		F7641BAF6515AC4ED6B00FE1 /* kitchen.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = kitchen.md; sourceTree = "<group>"; };
+		F7C2C1A672056E3991B29D84 /* r_poison-bottle.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "r_poison-bottle.png"; sourceTree = "<group>"; };
+		F89C6B879BFD0ACA8A702891 /* r_garden.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = r_garden.png; sourceTree = "<group>"; };
+		F9D2D055AD53BE52254EFC59 /* brandy-glass.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "brandy-glass.md"; sourceTree = "<group>"; };
+		FA21AA9FF0CC1BA661143677 /* r_dr-chen.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "r_dr-chen.png"; sourceTree = "<group>"; };
+		FD19B33C43F3805709882336 /* lady-margaret.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "lady-margaret.md"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0564645CDC690BF37C4096EC /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				8E1E55829549DDD059E7A6CD /* GameViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		0FEF6337A72E3F418CD2456F /* locations */ = {
+			isa = PBXGroup;
+			children = (
+				9375640793BAEF9AA9A311B9 /* dining-room.json */,
+				C6F6C7FCB2FDEAB2BADAF2F6 /* foyer.json */,
+				037DEEAA9C97A00FC8E4E97C /* garden.json */,
+				4D6A219482A857CAF45C7A8F /* kitchen.json */,
+				EFF6BE0E9D2E0241B8A11B7E /* library.json */,
+				A9328640B50484B332C9EB1C /* ph_dining-room.png */,
+				1DC92CBBC3E71FD731BEE23F /* ph_foyer.png */,
+				CDC9404CCE4C973064A63706 /* ph_garden.png */,
+				CE5B543E61A3FEFAE64CC61C /* ph_kitchen.png */,
+				4FCFA8CD245326D36EC6C152 /* ph_library.png */,
+				F0C7B8226797D0B4BC4D7156 /* ph_study.png */,
+				6ECF5482CEC61DBEC6D15253 /* r_dining-room.png */,
+				D24688AF3350FDF72845BF4F /* r_foyer.png */,
+				F89C6B879BFD0ACA8A702891 /* r_garden.png */,
+				0E29C20AFA5EF3BBC30D07FF /* r_kitchen.png */,
+				8B85EA56499EA11ECBC35641 /* r_library.png */,
+				7F844382B73D7738DAB6A536 /* r_study.png */,
+				676931A5E90E37598D3EA692 /* study.json */,
+			);
+			path = locations;
+			sourceTree = "<group>";
+		};
+		15D15EB1B6FE154D45505F8A /* MurderMystery */ = {
+			isa = PBXGroup;
+			children = (
+				1787C79277C1055B528A6E2E /* MurderMysteryApp.swift */,
+				5DD7DED9B12AE726D7BE86C3 /* Models */,
+				8A0D56991DC5E29B301607C0 /* Resources */,
+				40208FEB0EF8D646CE781084 /* Services */,
+				0564645CDC690BF37C4096EC /* ViewModels */,
+				3EFEBB2D54F6B4D70A94881D /* Views */,
+			);
+			path = MurderMystery;
+			sourceTree = "<group>";
+		};
+		1C780688922F16BDB1E50ADD /* characters */ = {
+			isa = PBXGroup;
+			children = (
+				2039962270D24577ECBB8B30 /* detective-foster.json */,
+				CF7E950122CC6D17485FDC6A /* dr-chen.json */,
+				08203EEFAD1F3BB54BC59092 /* james-hartley.json */,
+				A0C4947D6CADD606B9B37BB9 /* lady-margaret.json */,
+				34F13A8535B0A4B478A59CD5 /* ph_detective-foster.png */,
+				A6C77BE777CC7E43A2E11CC9 /* ph_dr-chen.png */,
+				3DC995584D7B785AEAD1CA1A /* ph_james-hartley.png */,
+				51F0A987454E4488AE06DF4E /* ph_lady-margaret.png */,
+				A51AB26E818C254600D9A1EF /* ph_thomas-reed.png */,
+				E1FA1EE8B030D979E471A735 /* ph_victoria-sterling.png */,
+				1E4A86B1AB76632A784BD85B /* r_detective-foster.png */,
+				FA21AA9FF0CC1BA661143677 /* r_dr-chen.png */,
+				32C35BB890AB030F48B88E3C /* r_james-hartley.png */,
+				A207F2EAD65CF365776951E5 /* r_lady-margaret.png */,
+				6CE068D4D2DBD294FFFEFCAD /* r_thomas-reed.png */,
+				F3E995974392F825BF995BB6 /* r_victoria-sterling.png */,
+				072F35D1DFAAF1A903A06180 /* thomas-reed.json */,
+				A21E77F78922C6AF43D77A06 /* victoria-sterling.json */,
+			);
+			path = characters;
+			sourceTree = "<group>";
+		};
+		1FFE476BD767EDED97FD2968 /* assets */ = {
+			isa = PBXGroup;
+			children = (
+				5C6C649DA70C85FB3E106443 /* map.json */,
+				0EEEEEE1D393360312554A99 /* ph_map.png */,
+				2B309926A28984897BD2ED39 /* ph_thumbnail.png */,
+				CD4A50F12C85A655FED321B2 /* r_map.png */,
+				E920FE66AE1C993514C6DD80 /* r_thumbnail.png */,
+				685F6B8A9341EF756F38F243 /* thumbnail.json */,
+				1C780688922F16BDB1E50ADD /* characters */,
+				8CD0640318F5CCFD034B05DC /* clues */,
+				0FEF6337A72E3F418CD2456F /* locations */,
+			);
+			path = assets;
+			sourceTree = "<group>";
+		};
+		3EFEBB2D54F6B4D70A94881D /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BB36E0077CB02158EC21B29A /* AccusationView.swift */,
+				15EB37A836BD30C4CFF4491E /* CrossPlatform.swift */,
+				D96121683FDB3E75A0D8D7C3 /* GameOverView.swift */,
+				426173FAA409E1FDE03B0EB4 /* GameView.swift */,
+				8493CC95D970A32915F11067 /* InterrogationView.swift */,
+				D22A91CCE01E7A21CEEA6DFE /* MapView.swift */,
+				4DFEED0514F365E6AFE61B84 /* MysteryImage.swift */,
+				1E5531D226808BCD921C9A8C /* MysterySelectionView.swift */,
+				D5BB027AFE8167058FEDBCE7 /* NotebookView.swift */,
+				7060F06AF07D3BC45784EF86 /* Game */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		40208FEB0EF8D646CE781084 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				C391A76C60E80D97ED5E80FD /* LLMService.swift */,
+				103AF60DEF9B21244E214702 /* MysteryLoader.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		4D823B669DC74056BBE67DC8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1CB68AE317160347907CD29D /* MurderMystery.app */,
+				08DF07C59E60B9FCC9252701 /* MurderMystery.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4E4691029A5742DCA8BBB5C8 = {
+			isa = PBXGroup;
+			children = (
+				4692B291358D8948FD3A0E21 /* Mysteries */,
+				15D15EB1B6FE154D45505F8A /* MurderMystery */,
+				4D823B669DC74056BBE67DC8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5DD7DED9B12AE726D7BE86C3 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				55066B347108860FD77CF4F7 /* GameState.swift */,
+				1C451C9E6777108245BCD64C /* Mystery.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		7060F06AF07D3BC45784EF86 /* Game */ = {
+			isa = PBXGroup;
+			children = (
+				485816A9C4602B8BA6F8B08E /* EvidenceView.swift */,
+				1535CFD4D4DB310909F887DC /* GameMapView.swift */,
+				3003CE62C70A76B0C12DDFA3 /* MainGameView.swift */,
+				9EC2BBA7604B15992E899D0C /* SceneView.swift */,
+				7D000AC818CE5833AA16FB55 /* StoryView.swift */,
+			);
+			path = Game;
+			sourceTree = "<group>";
+		};
+		8A0D56991DC5E29B301607C0 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8A2FF9C00787841CCC731C01 /* Mysteries */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		8A2FF9C00787841CCC731C01 /* Mysteries */ = {
+			isa = PBXGroup;
+			children = (
+				E476544EBB72449E2F0A3C64 /* blackwood-manor */,
+			);
+			path = Mysteries;
+			sourceTree = "<group>";
+		};
+		8CD0640318F5CCFD034B05DC /* clues */ = {
+			isa = PBXGroup;
+			children = (
+				1DE4F588D720BB49608EFF31 /* brandy-glass.json */,
+				CB68DDF55A5EB13507C2A08E /* business-contract.json */,
+				A2EDAE958160AAA9EE6D1B10 /* financial-ledger.json */,
+				EC796F9816075E5ADFF81CA1 /* love-letters.json */,
+				7913B00AF84B20BC11067DE6 /* muddy-footprints.json */,
+				3BD396FB503F513CA6F6FABA /* ph_brandy-glass.png */,
+				2E991C330D53F4263FEA0D22 /* ph_business-contract.png */,
+				2480B6AD0CE356D908A7C29F /* ph_financial-ledger.png */,
+				1A1EF85506ED6F73FB7EC307 /* ph_love-letters.png */,
+				98323DBCD4BC646C3B3E587D /* ph_muddy-footprints.png */,
+				24FAC8DAAB7C6A7536B014A5 /* ph_poison-bottle.png */,
+				64DE0AF0DA8FE812F83829A7 /* ph_prescription-note.png */,
+				8B98CD7554223D3356B3EAEB /* ph_reading-glasses.png */,
+				A4B2D3BF04263F33EAD96F2E /* ph_seating-chart.png */,
+				6C3A121715D8C65BD1D9F85F /* ph_spilled-brandy.png */,
+				4095E638F182E3C3A3E53C29 /* poison-bottle.json */,
+				5FD548AB8CF9A77F98B0F9DD /* prescription-note.json */,
+				3AEE9F83513CEA9322628C3E /* r_brandy-glass.png */,
+				0431DD4FF1606DBC711CA748 /* r_business-contract.png */,
+				74A5FB62BAC48384E390FC32 /* r_financial-ledger.png */,
+				077244F73EDB7146508C48C2 /* r_love-letters.png */,
+				0282DD160DDDD6C819DB4965 /* r_muddy-footprints.png */,
+				F7C2C1A672056E3991B29D84 /* r_poison-bottle.png */,
+				F67346A3B9196FC8C8623436 /* r_prescription-note.png */,
+				5043AA63DC4FBB2BC3711B6C /* r_reading-glasses.png */,
+				9E754C4D9AA37487F63235AB /* r_seating-chart.png */,
+				9C1EBC03482D64358E6269D8 /* r_spilled-brandy.png */,
+				7BA46499B77A45DEEF2ECF17 /* reading-glasses.json */,
+				48482022DDDB60561F0FFEA3 /* seating-chart.json */,
+				90A6697F4F3A6622B2FD98B7 /* spilled-brandy.json */,
+			);
+			path = clues;
+			sourceTree = "<group>";
+		};
+		8FEAD1555F1C338E8D28A025 /* characters */ = {
+			isa = PBXGroup;
+			children = (
+				95EDE1AEA831CA15B3A828C3 /* detective-foster.md */,
+				3BA4C95B9387F42728A69D4C /* dr-chen.md */,
+				1863717054477BE9132394A9 /* james-hartley.md */,
+				FD19B33C43F3805709882336 /* lady-margaret.md */,
+				C7105199E2BBE2300596FC70 /* thomas-reed.md */,
+				B019AD23222B30AE025B28FB /* victoria-sterling.md */,
+			);
+			path = characters;
+			sourceTree = "<group>";
+		};
+		D2076ECC606A5E0BF7910186 /* clues */ = {
+			isa = PBXGroup;
+			children = (
+				F9D2D055AD53BE52254EFC59 /* brandy-glass.md */,
+				C8FC826EE7EE110DF4EF16AC /* business-contract.md */,
+				2F2D8BBB6FDD29459E15F097 /* financial-ledger.md */,
+				5E59EC22A7FD8A5EB8B20E52 /* love-letters.md */,
+				092D65D5F6E0DD148424BDDA /* muddy-footprints.md */,
+				9D18C82999CFB675CCD91B02 /* poison-bottle.md */,
+				CACA32E3600BAD2A32AC2EB0 /* prescription-note.md */,
+				D71B85246A81D15DB1C63F61 /* reading-glasses.md */,
+				119DA13F56FE29A50D6159E6 /* seating-chart.md */,
+				1047276D9F8EC2F78F659E5F /* spilled-brandy.md */,
+			);
+			path = clues;
+			sourceTree = "<group>";
+		};
+		E476544EBB72449E2F0A3C64 /* blackwood-manor */ = {
+			isa = PBXGroup;
+			children = (
+				708E50A67C587478980EF812 /* intro.md */,
+				06B0F94C7EC894C7C72FEDE2 /* manifest.json */,
+				CD939C293DAB1207E9A80043 /* spoilers.md */,
+				1FFE476BD767EDED97FD2968 /* assets */,
+				8FEAD1555F1C338E8D28A025 /* characters */,
+				D2076ECC606A5E0BF7910186 /* clues */,
+				FCC527CE45B67097F71A6793 /* locations */,
+			);
+			path = "blackwood-manor";
+			sourceTree = "<group>";
+		};
+		FCC527CE45B67097F71A6793 /* locations */ = {
+			isa = PBXGroup;
+			children = (
+				707E3D4940FD32F704B71821 /* dining-room.md */,
+				E226872C677D3A55F07666A3 /* foyer.md */,
+				95D195554CD399C5A5E9B7AD /* garden.md */,
+				F7641BAF6515AC4ED6B00FE1 /* kitchen.md */,
+				A625205826A63F7A48ADAF3F /* library.md */,
+				5A5241251A30EE931CA2D769 /* study.md */,
+			);
+			path = locations;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1747F9D399FBB47894ACAF76 /* MurderMystery_iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69E8891E23BAC4F2375335D9 /* Build configuration list for PBXNativeTarget "MurderMystery_iOS" */;
+			buildPhases = (
+				ADAC3DE0F8055B48BBF0ECEB /* Sources */,
+				674AAA0D9313A6531D3F5666 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MurderMystery_iOS;
+			packageProductDependencies = (
+			);
+			productName = MurderMystery_iOS;
+			productReference = 1CB68AE317160347907CD29D /* MurderMystery.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4193567B5D88894F973C4F70 /* MurderMystery_macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 838FB6D5E6CB4A32F9BF50D3 /* Build configuration list for PBXNativeTarget "MurderMystery_macOS" */;
+			buildPhases = (
+				C36B49F0F67FA12C8AF91632 /* Sources */,
+				B89C1C5CCACBFC2E5045D9D6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MurderMystery_macOS;
+			packageProductDependencies = (
+			);
+			productName = MurderMystery_macOS;
+			productReference = 08DF07C59E60B9FCC9252701 /* MurderMystery.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		53ABC2CBB2AE766A49FC9ECA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2600;
+			};
+			buildConfigurationList = 555F1FFDE64AB3C0E38ECB96 /* Build configuration list for PBXProject "MurderMystery" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 4E4691029A5742DCA8BBB5C8;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1747F9D399FBB47894ACAF76 /* MurderMystery_iOS */,
+				4193567B5D88894F973C4F70 /* MurderMystery_macOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		674AAA0D9313A6531D3F5666 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3CB28E122CAE6D1C6594BC39 /* Mysteries in Resources */,
+				9D68974FED81A251FD67C391 /* brandy-glass.json in Resources */,
+				C0468A27184AA2C0BB9A02F9 /* brandy-glass.md in Resources */,
+				688D94C72057EA819DC4F04D /* business-contract.json in Resources */,
+				A050BB51E4C421E73B73671F /* business-contract.md in Resources */,
+				4513920F075A6C967E80A5BA /* detective-foster.json in Resources */,
+				A97B94CB327A9734F218CCCF /* detective-foster.md in Resources */,
+				9C2672DFBAE205BC284BD4C5 /* dining-room.json in Resources */,
+				C968FE87147942A7153B57D8 /* dining-room.md in Resources */,
+				4577049CFEE35AF45702E071 /* dr-chen.json in Resources */,
+				D954BA8EF851CA6A918CB3FF /* dr-chen.md in Resources */,
+				79B25E462B4BC077A8170DBF /* financial-ledger.json in Resources */,
+				4B7FDCBBDD9502636C7A1DF3 /* financial-ledger.md in Resources */,
+				DFFBCF4F143DF05B04996E57 /* foyer.json in Resources */,
+				0C5FBC186C2AAC285037B5A3 /* foyer.md in Resources */,
+				62503447A84A5145A4986978 /* garden.json in Resources */,
+				D410727DE4AB4D7B5EC85521 /* garden.md in Resources */,
+				F6862DDBD1BBAB9E15F2B720 /* intro.md in Resources */,
+				03D32E93A9371436A1C2F849 /* james-hartley.json in Resources */,
+				03DDBF346230F74EB35ACE9D /* james-hartley.md in Resources */,
+				97783516DC7ACA9105AF98B0 /* kitchen.json in Resources */,
+				8D9E00DE9440F819CA80D57E /* kitchen.md in Resources */,
+				FF36133A6D66D9BDFDF392BA /* lady-margaret.json in Resources */,
+				824921BA2002B3F83CAC0996 /* lady-margaret.md in Resources */,
+				40F6FD35C1043B0CBC5A4AC3 /* library.json in Resources */,
+				5CD44F82D5BC2A9FC75CEAF1 /* library.md in Resources */,
+				196E67CA0B332B34AAF062A7 /* love-letters.json in Resources */,
+				9A42F37255536BA0DFBB5D68 /* love-letters.md in Resources */,
+				978AFF16FDAF9A0EE0B7BECF /* manifest.json in Resources */,
+				556BD139176EED56E21588B4 /* map.json in Resources */,
+				C191BE211A61352E87AE2F1E /* muddy-footprints.json in Resources */,
+				3EBC40206A6608955F3748D7 /* muddy-footprints.md in Resources */,
+				EF8E4120DC0947F4B5F4C93B /* ph_brandy-glass.png in Resources */,
+				8A603A286498C4CDEB9FC605 /* ph_business-contract.png in Resources */,
+				89BC34E7E9397CC0EA03F779 /* ph_detective-foster.png in Resources */,
+				86919A1B28E9299CFF3C90F2 /* ph_dining-room.png in Resources */,
+				210B8271ACB5667582BFF069 /* ph_dr-chen.png in Resources */,
+				BA18781FAFAE948F4F888B7B /* ph_financial-ledger.png in Resources */,
+				72A74F1B7AFC5E27632308A5 /* ph_foyer.png in Resources */,
+				00BB7124CE65D05CF7E0C4B8 /* ph_garden.png in Resources */,
+				B7B26B4CCE0F014DE68A00EE /* ph_james-hartley.png in Resources */,
+				E5A589C7A931BBDBA23C7172 /* ph_kitchen.png in Resources */,
+				5B213133410DC053E650AED2 /* ph_lady-margaret.png in Resources */,
+				3C2CBEF7D03820DB5B0134AD /* ph_library.png in Resources */,
+				A5CB89F33199394E0B774D74 /* ph_love-letters.png in Resources */,
+				7C08B41D02E78367B373E36B /* ph_map.png in Resources */,
+				62C519CC7E258CB1FE74738F /* ph_muddy-footprints.png in Resources */,
+				73D5CFCC746CEEB3231ACD61 /* ph_poison-bottle.png in Resources */,
+				3A3A684484CBA941641CE417 /* ph_prescription-note.png in Resources */,
+				F4001E875A3BC2668A1D2EA6 /* ph_reading-glasses.png in Resources */,
+				48C1D2A86121C52291EE04FE /* ph_seating-chart.png in Resources */,
+				FDF52420F8879CD9EF57CAFD /* ph_spilled-brandy.png in Resources */,
+				6859EF3862C5ED8204051EDF /* ph_study.png in Resources */,
+				71CB6055A27712B5B7E79E2F /* ph_thomas-reed.png in Resources */,
+				82AA618A5E41B46E30739B8C /* ph_thumbnail.png in Resources */,
+				DF221DF9D5D2A6F572C8EB47 /* ph_victoria-sterling.png in Resources */,
+				562534E9F759D0F2480B14D1 /* poison-bottle.json in Resources */,
+				8ACB33300553B3B93E688892 /* poison-bottle.md in Resources */,
+				CAAEC7221B4CAE7002DD0D5E /* prescription-note.json in Resources */,
+				93D4706B0C05A49A63BDB074 /* prescription-note.md in Resources */,
+				4935EF5CEB360A35864E6208 /* r_brandy-glass.png in Resources */,
+				DECDEBC205DD086DCA9B9C15 /* r_business-contract.png in Resources */,
+				F139A427A70A75CB5AA4910C /* r_detective-foster.png in Resources */,
+				952373AA240C0FF163DF8748 /* r_dining-room.png in Resources */,
+				EE2F1336E892E17FE68F7FBB /* r_dr-chen.png in Resources */,
+				3BA9F88A5B8CD73F6C02A2E6 /* r_financial-ledger.png in Resources */,
+				A3A262830D3B292ACCEAD8C4 /* r_foyer.png in Resources */,
+				75240BEC80BB51BDE348EA84 /* r_garden.png in Resources */,
+				5A9413D4F5F76E273A294438 /* r_james-hartley.png in Resources */,
+				6470A7A53AFDF204C76C4FF4 /* r_kitchen.png in Resources */,
+				549D1CC4D25FA32244B23DD5 /* r_lady-margaret.png in Resources */,
+				B87C43B095EBA7F15DD19277 /* r_library.png in Resources */,
+				6949B3A25455C2269408AB36 /* r_love-letters.png in Resources */,
+				370BC80FFE0B419695DB569C /* r_map.png in Resources */,
+				26F174DFFCF61D5B2DF6A493 /* r_muddy-footprints.png in Resources */,
+				E6D42FBA719F978C52CE031A /* r_poison-bottle.png in Resources */,
+				8E8C21D932FEA8B79BB8C14D /* r_prescription-note.png in Resources */,
+				32C8C90848FC098BE8734AD2 /* r_reading-glasses.png in Resources */,
+				0C033AF8CD786BA80B51F503 /* r_seating-chart.png in Resources */,
+				B785CA32BAA5E0927A91D289 /* r_spilled-brandy.png in Resources */,
+				5A40C0A38BDAB105D435B567 /* r_study.png in Resources */,
+				2169595E88678BFCB89CF7AE /* r_thomas-reed.png in Resources */,
+				4EE18F95EE8384C1B1000893 /* r_thumbnail.png in Resources */,
+				B6956D35AFC115B5B47558DC /* r_victoria-sterling.png in Resources */,
+				F14F7964CC3FAB393B21F81B /* reading-glasses.json in Resources */,
+				BA434116DB6876A7B3B2792E /* reading-glasses.md in Resources */,
+				1286A286BBB5BC9B0E7AE75D /* seating-chart.json in Resources */,
+				555BBB9CB7A2D0F8620D082D /* seating-chart.md in Resources */,
+				712B3F6CE4C08F11152F97E2 /* spilled-brandy.json in Resources */,
+				BBCAF26AE6A9FD89E1C93526 /* spilled-brandy.md in Resources */,
+				8AD7FE4BA0E42524FBE4DE44 /* spoilers.md in Resources */,
+				7B06C120ECE4D36EA8B6AC19 /* study.json in Resources */,
+				709E0CCFE9DE13A8935B8E97 /* study.md in Resources */,
+				456FB1570294FBDCB7FB19A1 /* thomas-reed.json in Resources */,
+				FB1A79F5F916278792FBC7C7 /* thomas-reed.md in Resources */,
+				83E4E78096F73EF5F6ABEE8D /* thumbnail.json in Resources */,
+				9A0DFEC6A036DBA4EBFF0BD7 /* victoria-sterling.json in Resources */,
+				604BD41F2841BA578EA3A8D0 /* victoria-sterling.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B89C1C5CCACBFC2E5045D9D6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9FE97E6B5D2D54DD515982CA /* Mysteries in Resources */,
+				D68BAF918841EFCE92B1B72B /* brandy-glass.json in Resources */,
+				4016ED83C00325B1F817F888 /* brandy-glass.md in Resources */,
+				521BC8ADAC33D20E5D71E967 /* business-contract.json in Resources */,
+				F66CBDA4AA65FE511462C890 /* business-contract.md in Resources */,
+				4D9D80BAB9C129ECD6EAF4F3 /* detective-foster.json in Resources */,
+				149E1F0DAB0874ADF7DF458E /* detective-foster.md in Resources */,
+				01C3AFC8B5DDA99D2CB61B87 /* dining-room.json in Resources */,
+				E6801E77B0F5F6A905DBD8E6 /* dining-room.md in Resources */,
+				399EBEB3A719973734BFEA54 /* dr-chen.json in Resources */,
+				8010D1472A471FDD83950CDB /* dr-chen.md in Resources */,
+				DC46B2E49DDE952F6F8CC7B1 /* financial-ledger.json in Resources */,
+				92C007B0F38B7ED4FB064D6B /* financial-ledger.md in Resources */,
+				98CC4088127CDD39FABB5BAA /* foyer.json in Resources */,
+				E6D70CA2D9AA7275C2FCA363 /* foyer.md in Resources */,
+				04BEEF46EAC304EFB39F6ED7 /* garden.json in Resources */,
+				74892AFCCEFD4F63984AEB8C /* garden.md in Resources */,
+				BA18ED397FB3EDFB588623A1 /* intro.md in Resources */,
+				7428229AE222486DE6A58638 /* james-hartley.json in Resources */,
+				F34AA5537B53C6473853ADA0 /* james-hartley.md in Resources */,
+				E23238599604B27A222B1CBA /* kitchen.json in Resources */,
+				89C49D3EDEA2E2C68FA92654 /* kitchen.md in Resources */,
+				8AA8507CA69A946ABF56D67B /* lady-margaret.json in Resources */,
+				4590ABCB66A9DD6A99810C07 /* lady-margaret.md in Resources */,
+				58CA7A919E5BBF2958445E10 /* library.json in Resources */,
+				8DDC8A301B24E2945E7056E1 /* library.md in Resources */,
+				20FD16146D5F7B0E01A6D94D /* love-letters.json in Resources */,
+				F17449B82F1BE4B6E53A9CC7 /* love-letters.md in Resources */,
+				7395EADFE5091F92E350DE4D /* manifest.json in Resources */,
+				4C27134144F7A6714C857586 /* map.json in Resources */,
+				EA7B4FC2E7278A88B4C440EC /* muddy-footprints.json in Resources */,
+				FE7C8F9CD9F1A77618D5385F /* muddy-footprints.md in Resources */,
+				F7B98E902D43E49A3444D56B /* ph_brandy-glass.png in Resources */,
+				6568D041A60E4F68A016E618 /* ph_business-contract.png in Resources */,
+				EF0170F30AD1095817C3B625 /* ph_detective-foster.png in Resources */,
+				D583EB617EFCE187C9D43D59 /* ph_dining-room.png in Resources */,
+				85CC2C603821D1F5C7EFF53B /* ph_dr-chen.png in Resources */,
+				69D21E07AD11A222530FC299 /* ph_financial-ledger.png in Resources */,
+				4C80509972BA8669A25A3E82 /* ph_foyer.png in Resources */,
+				FB9909053168065463B7D13B /* ph_garden.png in Resources */,
+				14636A3BD75D55E7370920DA /* ph_james-hartley.png in Resources */,
+				3C24D3F00B37C2A8D17C665B /* ph_kitchen.png in Resources */,
+				81C024F7111F03D10C45C6C6 /* ph_lady-margaret.png in Resources */,
+				FC9E34936650E475FA478689 /* ph_library.png in Resources */,
+				02CCA1B1A11A9325084D94B1 /* ph_love-letters.png in Resources */,
+				6FBE77537D0E0EB10879E657 /* ph_map.png in Resources */,
+				7DAC6A20106BF0059B48EADF /* ph_muddy-footprints.png in Resources */,
+				A10FE1D3E25FA8CC05586692 /* ph_poison-bottle.png in Resources */,
+				9D9A9F1997760DBBB0307434 /* ph_prescription-note.png in Resources */,
+				6B0EA5401EA4491ABC740C2A /* ph_reading-glasses.png in Resources */,
+				38B455F8685F4384DB6AAE32 /* ph_seating-chart.png in Resources */,
+				1E74FF23C943EB1E5A7DD5C6 /* ph_spilled-brandy.png in Resources */,
+				79E0D1F818FF4DA79458A1D6 /* ph_study.png in Resources */,
+				4D8E7D7EE4B06D8AA3C622C9 /* ph_thomas-reed.png in Resources */,
+				F7BF83FA35D5741CD3534885 /* ph_thumbnail.png in Resources */,
+				CDAA0D5E051C9CF7EAFCDD73 /* ph_victoria-sterling.png in Resources */,
+				145037ACAD36872D45690AC1 /* poison-bottle.json in Resources */,
+				FD92616BFC43A967B31905F9 /* poison-bottle.md in Resources */,
+				A0F700186FFD46F5C5028D12 /* prescription-note.json in Resources */,
+				A5F62FDD245D6F9670FC2C5B /* prescription-note.md in Resources */,
+				745FD744F630898507120E28 /* r_brandy-glass.png in Resources */,
+				39AB55D66E06EECEB85A5535 /* r_business-contract.png in Resources */,
+				18767D7EF70BDB4D81C1E675 /* r_detective-foster.png in Resources */,
+				E0943C553F341222BDEDBB65 /* r_dining-room.png in Resources */,
+				74D326AB2D2AAA1EDDA60F69 /* r_dr-chen.png in Resources */,
+				9B2A27BE836E7E81A338D100 /* r_financial-ledger.png in Resources */,
+				76AE7B7AE2E5BDC46E3F70A2 /* r_foyer.png in Resources */,
+				EF61224C0AD642590ACE663E /* r_garden.png in Resources */,
+				E6DE1472967A9196CEA9AFD2 /* r_james-hartley.png in Resources */,
+				10DD6A4C7FD8DCDBCE3FC99F /* r_kitchen.png in Resources */,
+				2C0ADA43F4DDBF8AA926E464 /* r_lady-margaret.png in Resources */,
+				93DF22A5E6A1D1DBC79D035D /* r_library.png in Resources */,
+				B19C8B82BCADD5034F6D8B17 /* r_love-letters.png in Resources */,
+				7A0B3DBC90F583578AB5BA50 /* r_map.png in Resources */,
+				805D77610735921C091DB109 /* r_muddy-footprints.png in Resources */,
+				05ED157D443AC56FE0C3811B /* r_poison-bottle.png in Resources */,
+				B440FA073A9202754ED62E92 /* r_prescription-note.png in Resources */,
+				658930554BD1BFB27F4AA0C5 /* r_reading-glasses.png in Resources */,
+				190ABA5A2332B2484B755169 /* r_seating-chart.png in Resources */,
+				AC63872915FF1C1D8D21641C /* r_spilled-brandy.png in Resources */,
+				C47F362B90AA71BD5C420684 /* r_study.png in Resources */,
+				FDC6FA192F98F58D93888A30 /* r_thomas-reed.png in Resources */,
+				42D64E2D864768B5CC864CA6 /* r_thumbnail.png in Resources */,
+				5D08A7DD76432D01730AB36C /* r_victoria-sterling.png in Resources */,
+				1BFDF9B48714C2147732FB9D /* reading-glasses.json in Resources */,
+				1ABB7903B851FC11441A219E /* reading-glasses.md in Resources */,
+				95C447D7C368FE25CE1E7901 /* seating-chart.json in Resources */,
+				2733E28BB9BC615C226F249F /* seating-chart.md in Resources */,
+				88514B68CAB78B64CA568F10 /* spilled-brandy.json in Resources */,
+				9F3C2534A99F9E5D99D713F3 /* spilled-brandy.md in Resources */,
+				6B1BCEB86D58DC12579E29D3 /* spoilers.md in Resources */,
+				0B3A6D5FC5C48A2792CA73E4 /* study.json in Resources */,
+				2BE00DFBC8F9E4EC07644E02 /* study.md in Resources */,
+				765A2DBEB9FFF6741BA7089D /* thomas-reed.json in Resources */,
+				F8E823D1FB446D9F586C4CDD /* thomas-reed.md in Resources */,
+				20BAE0B985151AF0E8E5DC27 /* thumbnail.json in Resources */,
+				0C886B5B7A3D9E4CF20DD7C6 /* victoria-sterling.json in Resources */,
+				C10E152D7AFAA47F292AFD0C /* victoria-sterling.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		ADAC3DE0F8055B48BBF0ECEB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3AAF3CCDC1523AFC8C3D60C5 /* AccusationView.swift in Sources */,
+				7F09719E60B064BFEF11CEAA /* CrossPlatform.swift in Sources */,
+				1DE96A204E8731AAF69A3407 /* EvidenceView.swift in Sources */,
+				3163DC5F9F2FDCFFDE27470B /* GameMapView.swift in Sources */,
+				E4AA1AF006D0A66E11A42AE4 /* GameOverView.swift in Sources */,
+				D3DCEC94FD8481E30EB71D42 /* GameState.swift in Sources */,
+				2F92CD743BAFCDA3E55988C4 /* GameView.swift in Sources */,
+				87D845EDDF96B18BB7D8ED79 /* GameViewModel.swift in Sources */,
+				AFEFAE217EAC8CB01229A468 /* InterrogationView.swift in Sources */,
+				D368F74E83CD6F129D5E361A /* LLMService.swift in Sources */,
+				AE63DEF56DF7AD1E804874A8 /* MainGameView.swift in Sources */,
+				E0446C7AE04FF2284EF8D6C0 /* MapView.swift in Sources */,
+				49A21659DDB6DB77AD01B7F8 /* MurderMysteryApp.swift in Sources */,
+				26B8C10CD1E7FAAC2F16AE82 /* Mystery.swift in Sources */,
+				04B31DCF09ABE3EA0E21190A /* MysteryImage.swift in Sources */,
+				4DCC67FE04D996B3CF8892E0 /* MysteryLoader.swift in Sources */,
+				ABC80FE68C27D21EE295896F /* MysterySelectionView.swift in Sources */,
+				4F95C1A182B13F88F972FDFD /* NotebookView.swift in Sources */,
+				D518568A9ED7F06107EE71BC /* SceneView.swift in Sources */,
+				2B38DD3B28C32B1E4264975E /* StoryView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C36B49F0F67FA12C8AF91632 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3BE50E9E7D31B7337661BF14 /* AccusationView.swift in Sources */,
+				B642C08D50BBF1B5FE6F3748 /* CrossPlatform.swift in Sources */,
+				A00486F0896FCF0A9C91AE53 /* EvidenceView.swift in Sources */,
+				BE890E451403460F48BD54CD /* GameMapView.swift in Sources */,
+				868FDF36CBACDB3B674E2A4A /* GameOverView.swift in Sources */,
+				229D18B54DFBE1762926B018 /* GameState.swift in Sources */,
+				EB81CF2E6308BCD0477C1E04 /* GameView.swift in Sources */,
+				0CB3FB04EE3BF8123008ACA7 /* GameViewModel.swift in Sources */,
+				D19D5782B2275936D5851785 /* InterrogationView.swift in Sources */,
+				CA1CF300EE64BDF383A2A618 /* LLMService.swift in Sources */,
+				8E710591E1CEBA169C90E55B /* MainGameView.swift in Sources */,
+				0904EA200DE0087DA0CFF570 /* MapView.swift in Sources */,
+				94B20A78813A7FAF9C8415E8 /* MurderMysteryApp.swift in Sources */,
+				C2CBE802D23B44A1183836A0 /* Mystery.swift in Sources */,
+				D2C69E43144A74C751B7DF0E /* MysteryImage.swift in Sources */,
+				7D9EFEFE28C6A25034010C18 /* MysteryLoader.swift in Sources */,
+				7285B773A241C266B7BE832D /* MysterySelectionView.swift in Sources */,
+				846B620566591E6B9B832C26 /* NotebookView.swift in Sources */,
+				480D1694607A35D103A2F9DB /* SceneView.swift in Sources */,
+				D56A3BBEF98124E1620544BC /* StoryView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		097F9804196C9D631A90885E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MurderMystery/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.murdermystery.app;
+				PRODUCT_NAME = MurderMystery;
+				SDKROOT = macosx;
+				SUPPORTS_MACCATALYST = NO;
+			};
+			name = Release;
+		};
+		472891FC64E8C9E958FEF860 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		92D0FBE7F9FD3DB1B8B67CD3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MurderMystery/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.murdermystery.app;
+				PRODUCT_NAME = MurderMystery;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AEE77666AE83530CF51A5146 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MurderMystery/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.murdermystery.app;
+				PRODUCT_NAME = MurderMystery;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BBFA92F93D21B1570DEE9EE1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MurderMystery/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.murdermystery.app;
+				PRODUCT_NAME = MurderMystery;
+				SDKROOT = macosx;
+				SUPPORTS_MACCATALYST = NO;
+			};
+			name = Debug;
+		};
+		EC6F42E637318DB4CED21BC2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		555F1FFDE64AB3C0E38ECB96 /* Build configuration list for PBXProject "MurderMystery" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				472891FC64E8C9E958FEF860 /* Debug */,
+				EC6F42E637318DB4CED21BC2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		69E8891E23BAC4F2375335D9 /* Build configuration list for PBXNativeTarget "MurderMystery_iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AEE77666AE83530CF51A5146 /* Debug */,
+				92D0FBE7F9FD3DB1B8B67CD3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		838FB6D5E6CB4A32F9BF50D3 /* Build configuration list for PBXNativeTarget "MurderMystery_macOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BBFA92F93D21B1570DEE9EE1 /* Debug */,
+				097F9804196C9D631A90885E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 53ABC2CBB2AE766A49FC9ECA /* Project object */;
+}
