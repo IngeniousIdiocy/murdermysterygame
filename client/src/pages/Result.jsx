@@ -58,26 +58,32 @@ function Result() {
             <p>
               <strong>Suspect:</strong> {result.accusedName}
             </p>
-            <div className="accusation-verdict">
-              {result.suspectCorrect ? (
+            {result.isCorrect && (
+              <div className="accusation-verdict">
                 <span className="badge badge-success">Correct Suspect</span>
-              ) : (
-                <span className="badge badge-danger">Wrong Suspect</span>
-              )}
-              {result.motiveCorrect ? (
                 <span className="badge badge-success">Correct Motive</span>
-              ) : (
-                <span className="badge badge-danger">Wrong Motive</span>
-              )}
-            </div>
+              </div>
+            )}
           </div>
 
-          <div className="result-explanation card">
-            <h3>The Truth Revealed</h3>
-            <div className="explanation-text">
-              <Markdown>{result.explanation}</Markdown>
+          {result.isCorrect ? (
+            <div className="result-explanation card">
+              <h3>The Truth Revealed</h3>
+              <div className="explanation-text">
+                <Markdown>{result.explanation}</Markdown>
+              </div>
             </div>
-          </div>
+          ) : (
+            <div className="result-explanation card">
+              <h3>Keep Investigating</h3>
+              <div className="explanation-text">
+                <p>Review your evidence and interviews carefully. The truth is out there...</p>
+                <Link to={`/game/${mysteryId}`} className="btn btn-primary mt-1">
+                  Continue Investigation
+                </Link>
+              </div>
+            </div>
+          )}
 
           <div className="result-stats card">
             <h3>Investigation Stats</h3>

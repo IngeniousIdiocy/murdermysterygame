@@ -40,6 +40,15 @@ function gameReducer(state, action) {
     case 'SET_ERROR':
       return { ...state, error: action.payload, isLoading: false };
 
+    // SET_MYSTERY_DATA: For RESUMING a game - only loads mystery data, preserves progress
+    case 'SET_MYSTERY_DATA':
+      return {
+        ...state,
+        mystery: action.payload,
+        isLoading: false,
+      };
+
+    // LOAD_MYSTERY: For starting a NEW game - resets all progress
     case 'LOAD_MYSTERY':
       return {
         ...state,
@@ -109,6 +118,8 @@ function gameReducer(state, action) {
       };
 
     case 'RESET_GAME':
+      // Clear localStorage when resetting
+      localStorage.removeItem(config.storage.gameState);
       return {
         ...initialState,
         gameMode: state.gameMode,
@@ -155,6 +166,10 @@ export function GameProvider({ children }) {
     if (saved) {
       try {
         const parsed = JSON.parse(saved);
+        // Convert "Infinity" string back to Infinity (JSON can't serialize Infinity)
+        if (parsed.questionLimit === 'Infinity' || parsed.questionLimit === null) {
+          parsed.questionLimit = Infinity;
+        }
         dispatch({ type: 'LOAD_SAVED_STATE', payload: parsed });
       } catch (e) {
         console.error('Failed to load saved state:', e);
@@ -162,16 +177,19 @@ export function GameProvider({ children }) {
     }
   }, []);
 
-  // Save state on changes (debounced)
+  // Save state on changes (immediate - no debounce to prevent data loss on refresh)
   // Note: We exclude 'mystery' from localStorage - it should always be loaded fresh from server
   // This ensures any changes to manifest.json (like map positions) are picked up on reload
+  // Note: JSON.stringify(Infinity) returns "null", so we convert to string "Infinity" for storage
   useEffect(() => {
     if (state.mysteryId) {
-      const timeout = setTimeout(() => {
-        const { mystery, ...stateWithoutMystery } = state;
-        localStorage.setItem(config.storage.gameState, JSON.stringify(stateWithoutMystery));
-      }, 500);
-      return () => clearTimeout(timeout);
+      const { mystery, ...stateWithoutMystery } = state;
+      // Handle Infinity for JSON serialization
+      const toSave = {
+        ...stateWithoutMystery,
+        questionLimit: state.questionLimit === Infinity ? 'Infinity' : state.questionLimit,
+      };
+      localStorage.setItem(config.storage.gameState, JSON.stringify(toSave));
     }
   }, [state]);
 

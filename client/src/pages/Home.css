@@ -31,6 +31,35 @@
   margin-bottom: 4rem;
 }
 
+.saved-game-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1rem;
+  background: var(--color-bg-light);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  margin-bottom: 0.5rem;
+}
+
+.saved-game-label {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.saved-game-name {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(--color-primary);
+}
+
+.saved-game-progress {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
 .btn-large {
   padding: 1rem 2rem;
   font-size: 1.2rem;

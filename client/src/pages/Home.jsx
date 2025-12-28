@@ -1,14 +1,37 @@
-import { Link } from 'react-router-dom';
+import { useState } from 'react';
+import { Link, useNavigate } from 'react-router-dom';
 import { useGame } from '../context/GameContext';
+import ConfirmDialog from '../components/ConfirmDialog';
 import './Home.css';
 
 function Home() {
   const { state, dispatch } = useGame();
+  const navigate = useNavigate();
+  const [showConfirm, setShowConfirm] = useState(false);
 
   const hasSavedGame = state.mysteryId !== null;
 
-  const handleNewGame = () => {
+  // Format mystery ID for display (e.g., "blackwood-manor" -> "Blackwood Manor")
+  const formatMysteryName = (id) => {
+    if (!id) return '';
+    return id
+      .split('-')
+      .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+      .join(' ');
+  };
+
+  const handleNewGameClick = () => {
+    if (hasSavedGame) {
+      setShowConfirm(true);
+    } else {
+      navigate('/select');
+    }
+  };
+
+  const handleConfirmNewGame = () => {
     dispatch({ type: 'RESET_GAME' });
+    setShowConfirm(false);
+    navigate('/select');
   };
 
   return (
@@ -19,18 +42,26 @@ function Home() {
 
         <div className="home-actions">
           {hasSavedGame && (
-            <Link to={`/game/${state.mysteryId}`} className="btn btn-primary btn-large">
-              Continue Game
-            </Link>
+            <>
+              <div className="saved-game-info">
+                <span className="saved-game-label">Saved Game:</span>
+                <span className="saved-game-name">{formatMysteryName(state.mysteryId)}</span>
+                <span className="saved-game-progress">
+                  {state.discoveredClues.length} clues | {state.talkedToCharacters.length} interviews
+                </span>
+              </div>
+              <Link to={`/game/${state.mysteryId}`} className="btn btn-primary btn-large">
+                Resume Game
+              </Link>
+            </>
           )}
 
-          <Link
-            to="/select"
+          <button
             className="btn btn-secondary btn-large"
-            onClick={hasSavedGame ? handleNewGame : undefined}
+            onClick={handleNewGameClick}
           >
             {hasSavedGame ? 'New Game' : 'Start Game'}
-          </Link>
+          </button>
         </div>
 
         <div className="home-features">
@@ -51,6 +82,18 @@ function Home() {
           </div>
         </div>
       </div>
+
+      {showConfirm && (
+        <ConfirmDialog
+          title="Start New Game?"
+          message="Your current progress will be lost. This cannot be undone."
+          confirmText="New Game"
+          cancelText="Cancel"
+          onConfirm={handleConfirmNewGame}
+          onCancel={() => setShowConfirm(false)}
+          danger
+        />
+      )}
     </div>
   );
 }

@@ -181,3 +181,62 @@
   text-align: center;
   background: var(--color-bg);
 }
+
+/* Game menu overlay */
+.game-menu-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: 250;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.game-menu {
+  background: var(--color-bg);
+  border-top: 1px solid var(--color-border);
+  border-radius: var(--radius) var(--radius) 0 0;
+  width: 100%;
+  max-width: 400px;
+  padding: 1rem;
+  padding-bottom: calc(1rem + env(safe-area-inset-bottom, 0));
+  animation: slideUp 0.2s ease-out;
+}
+
+.game-menu h3 {
+  text-align: center;
+  margin: 0 0 1rem;
+  font-size: 1rem;
+  color: var(--color-text-muted);
+}
+
+.menu-item {
+  display: block;
+  width: 100%;
+  padding: 0.875rem 1rem;
+  margin-bottom: 0.5rem;
+  background: var(--color-bg-light);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  color: var(--color-text);
+  font-size: 1rem;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.menu-item:active {
+  background: var(--color-bg-lighter);
+}
+
+.menu-item-danger {
+  color: var(--color-danger);
+}
+
+.menu-item-cancel {
+  background: transparent;
+  border-color: transparent;
+  color: var(--color-text-muted);
+  margin-bottom: 0;
+}

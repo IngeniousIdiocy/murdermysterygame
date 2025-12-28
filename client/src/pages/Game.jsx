@@ -7,6 +7,7 @@ import ChatPanel from '../components/ChatPanel';
 import EvidenceDrawer from '../components/EvidenceDrawer';
 import MapView from '../components/MapView';
 import Markdown from '../components/Markdown';
+import ConfirmDialog from '../components/ConfirmDialog';
 import './Game.css';
 
 // Cache-busting version - increment when assets change
@@ -20,6 +21,8 @@ function Game() {
   const [showIntro, setShowIntro] = useState(false);
   const [showEvidence, setShowEvidence] = useState(false);
   const [showNavigation, setShowNavigation] = useState(false);
+  const [showMenu, setShowMenu] = useState(false);
+  const [confirmAction, setConfirmAction] = useState(null); // 'restart' | 'quit' | null
 
   // Load mystery if not loaded
   useEffect(() => {
@@ -34,8 +37,30 @@ function Game() {
     try {
       dispatch({ type: 'SET_LOADING', payload: true });
       const mystery = await api.loadMystery(mysteryId);
-      dispatch({ type: 'LOAD_MYSTERY', payload: mystery });
-      setShowIntro(true);
+
+      // Detect resume vs new game:
+      // Check localStorage directly to avoid stale closure issues with state
+      // (state might not be updated yet when this function runs)
+      let isResume = false;
+      try {
+        const saved = localStorage.getItem('murderMystery_gameState');
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          isResume = parsed.mysteryId === mysteryId &&
+                     parsed.visitedLocations &&
+                     parsed.visitedLocations.length > 0;
+        }
+      } catch (e) {
+        // If localStorage read fails, treat as new game
+      }
+
+      if (isResume) {
+        dispatch({ type: 'SET_MYSTERY_DATA', payload: mystery });
+        // Don't show intro on resume - they've seen it
+      } else {
+        dispatch({ type: 'LOAD_MYSTERY', payload: mystery });
+        setShowIntro(true);
+      }
     } catch (err) {
       dispatch({ type: 'SET_ERROR', payload: err.message });
     }
@@ -53,6 +78,32 @@ function Game() {
   const handleNavigate = (locationId) => {
     dispatch({ type: 'MOVE_TO_LOCATION', payload: locationId });
     setShowNavigation(false);
+  };
+
+  const handleRestart = () => {
+    setShowMenu(false);
+    setConfirmAction('restart');
+  };
+
+  const handleQuit = () => {
+    setShowMenu(false);
+    setConfirmAction('quit');
+  };
+
+  const handleConfirmRestart = async () => {
+    // Reset game but stay on same mystery
+    dispatch({ type: 'RESET_GAME' });
+    setConfirmAction(null);
+    // Reload mystery to start fresh
+    const mystery = await api.loadMystery(mysteryId);
+    dispatch({ type: 'LOAD_MYSTERY', payload: mystery });
+    setShowIntro(true);
+  };
+
+  const handleConfirmQuit = () => {
+    dispatch({ type: 'RESET_GAME' });
+    setConfirmAction(null);
+    navigate('/');
   };
 
   if (state.isLoading || !state.mystery) {
@@ -109,7 +160,9 @@ function Game() {
                 <Markdown>{state.mystery.intro}</Markdown>
               </div>
               <button className="btn btn-primary btn-large" onClick={() => setShowIntro(false)}>
-                Begin Investigation
+                {state.discoveredClues.length > 0 || state.talkedToCharacters.length > 0
+                  ? 'Continue Investigation'
+                  : 'Begin Investigation'}
               </button>
             </div>
           </div>
@@ -142,6 +195,13 @@ function Game() {
 
       {/* Bottom action bar */}
       <nav className="game-bottom-bar">
+        <button
+          className="bottom-bar-btn"
+          onClick={() => setShowMenu(true)}
+        >
+          <span className="bottom-bar-icon">☰</span>
+          <span className="bottom-bar-label">Menu</span>
+        </button>
         <button
           className="bottom-bar-btn"
           onClick={() => setShowNavigation(true)}
@@ -213,6 +273,50 @@ function Game() {
             })
           }
           onClose={handleCloseChat}
+        />
+      )}
+
+      {/* Game menu */}
+      {showMenu && (
+        <div className="game-menu-overlay" onClick={() => setShowMenu(false)}>
+          <div className="game-menu" onClick={(e) => e.stopPropagation()}>
+            <h3>Menu</h3>
+            <button className="menu-item" onClick={() => { setShowMenu(false); navigate('/'); }}>
+              Return to Home
+            </button>
+            <button className="menu-item menu-item-danger" onClick={handleRestart}>
+              Restart Mystery
+            </button>
+            <button className="menu-item menu-item-danger" onClick={handleQuit}>
+              Quit Game
+            </button>
+            <button className="menu-item menu-item-cancel" onClick={() => setShowMenu(false)}>
+              Cancel
+            </button>
+          </div>
+        </div>
+      )}
+
+      {/* Confirmation dialogs */}
+      {confirmAction === 'restart' && (
+        <ConfirmDialog
+          title="Restart Mystery?"
+          message="All your progress will be lost. You'll start from the beginning."
+          confirmText="Restart"
+          onConfirm={handleConfirmRestart}
+          onCancel={() => setConfirmAction(null)}
+          danger
+        />
+      )}
+
+      {confirmAction === 'quit' && (
+        <ConfirmDialog
+          title="Quit Game?"
+          message="All your progress will be lost. You'll return to the home screen."
+          confirmText="Quit"
+          onConfirm={handleConfirmQuit}
+          onCancel={() => setConfirmAction(null)}
+          danger
         />
       )}
     </div>

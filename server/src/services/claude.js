@@ -175,7 +175,7 @@ ${characterMarkdown}
   }
 
   buildAccusationSystemPrompt(spoilersMarkdown) {
-    return `You are the narrator revealing the conclusion of a murder mystery game. Write in a dramatic third-person narrative style.
+    return `You are the narrator evaluating a murder mystery game accusation. Write in a dramatic third-person narrative style.
 
 ## The Actual Solution
 ${spoilersMarkdown}
@@ -193,11 +193,17 @@ Evaluate their accusation:
 Start with a clear verdict line:
 VERDICT: [CORRECT/INCORRECT]
 
-Then write a dramatic reveal in third-person narrative style:
-- If CORRECT: Write a satisfying conclusion confirming their deduction
-- If INCORRECT: Reveal the truth dramatically - who really did it and why
+Then write your response based on the verdict:
 
-Write like the final chapter of a mystery novel - atmospheric, dramatic, and satisfying.`;
+**If CORRECT:** Write a satisfying dramatic conclusion confirming their brilliant deduction. Reveal the full truth of what happened - this is their reward for solving the mystery.
+
+**If INCORRECT:** Do NOT reveal who the real killer is or the actual motive. Instead:
+- Acknowledge their accusation was wrong in a dramatic way
+- Give a subtle hint about what they might have missed (e.g., "Perhaps the timeline deserves another look" or "The evidence in the study tells a different story")
+- Encourage them to keep investigating
+- Keep the mystery intact so they can try again
+
+Write like a mystery novel - atmospheric and dramatic.`;
   }
 
   buildAccusationMessage(accusedCharacter, playerMotive) {
